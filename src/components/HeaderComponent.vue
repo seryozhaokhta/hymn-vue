@@ -1,15 +1,20 @@
 <!-- src/components/HeaderComponent.vue -->
 
 <template>
-    <header class="header">
-        <div class="header-left">
-            <h1>{{ $t('title') }}</h1>
+    <header class="header micro">
+        <div class="cell">
+            <h1 class="title"><RouterLink to="/" class="home">{{ $t('author') }} — {{ $t('title') }}</RouterLink></h1>
         </div>
-        <div class="header-right">
+        <div class="cell incipit">{{ $t('incipit') }}</div>
+        <div class="cell">{{ $t('era') }}</div>
+        <div class="cell controls">
             <LanguageSwitcher />
-            <button class="toggle-theme" @click="toggleTheme">
-                <img :src="isDarkMode ? darkModeIcon : lightModeIcon" alt="Toggle Theme" />
-            </button>
+            <span class="sep" aria-hidden="true">·</span>
+            <button class="text-toggle" :class="{ active: !isDarkMode }" :aria-pressed="!isDarkMode"
+                @click="isDarkMode && toggleTheme()">{{ $t('light') }}</button>
+            <span class="slash" aria-hidden="true">/</span>
+            <button class="text-toggle" :class="{ active: isDarkMode }" :aria-pressed="isDarkMode"
+                @click="!isDarkMode && toggleTheme()">{{ $t('dark') }}</button>
         </div>
     </header>
 </template>
@@ -19,23 +24,12 @@ import { defineComponent } from 'vue';
 import { useTheme } from '../composables/useTheme';
 import LanguageSwitcher from './LanguageSwitcher.vue';
 
-import darkModeIcon from '@/assets/icons/dark-mode.svg';
-import lightModeIcon from '@/assets/icons/light-mode.svg';
-
 export default defineComponent({
     name: 'HeaderComponent',
-    components: {
-        LanguageSwitcher,
-    },
+    components: { LanguageSwitcher },
     setup() {
         const { isDarkMode, toggleTheme } = useTheme();
-
-        return {
-            isDarkMode,
-            toggleTheme,
-            darkModeIcon,
-            lightModeIcon,
-        };
+        return { isDarkMode, toggleTheme };
     },
 });
 </script>

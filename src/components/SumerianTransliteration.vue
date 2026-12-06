@@ -1,15 +1,11 @@
 <!-- src/components/SumerianTransliteration.vue -->
 
 <template>
-    <div class="sumerian-transliteration-container">
-        <div class="sumerian-text">
-            <span v-for="(symbolGroup, index) in symbolGroups" :key="'symbol-' + index"
+    <div class="sumerian-transliteration-container" :class="{ unlinked: !linked }">
+        <div class="sumerian-text" ref="tilesEl" lang="sux-Xsux">
+            <span v-for="(symbolGroup, index) in symbolGroups" :key="'symbol-' + index" class="tile"
                 @mouseenter="setHoveredIndex(index)" @mouseleave="clearHoveredIndex"
-                :class="{ 'highlighted-symbol': hoveredIndex === index }">
-                <template v-for="(symbol, idx) in symbolGroup" :key="'sym-' + idx">
-                    {{ symbol }}<span v-if="idx < symbolGroup.length - 1"> </span>
-                </template>
-            </span>
+                :class="{ 'highlighted-symbol': hoveredIndex === index }">{{ symbolGroup.join('') }}</span>
         </div>
         <div class="transliteration-text">
             <!-- Разделяем рендеринг на 'word' и 'separator' токены -->
@@ -35,7 +31,8 @@
 </template>
 
 <script lang="ts">
-import { defineComponent, ref, computed, watch } from 'vue';
+import { defineComponent, ref, computed, watch, nextTick } from 'vue';
+import gsap from 'gsap';
 
 // Определение типов
 type WordToken = {
@@ -72,8 +69,30 @@ export default defineComponent({
             required: false,
             default: () => [],
         },
+        // Строка открыта: знаки раскрываются веером, как карточки
+        active: {
+            type: Boolean,
+            default: false,
+        },
     },
     setup(props) {
+        const tilesEl = ref<HTMLElement | null>(null);
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        watch(
+            () => props.active,
+            async (open) => {
+                if (!open || reduceMotion) return;
+                await nextTick();
+                const tiles = tilesEl.value?.querySelectorAll('.tile');
+                if (!tiles?.length) return;
+                gsap.fromTo(
+                    tiles,
+                    { y: 6, opacity: 0 },
+                    { y: 0, opacity: 1, duration: 0.6, ease: 'power3.out', stagger: 0.025, delay: 0.1, clearProps: 'transform' }
+                );
+            }
+        );
+
         // Разбиваем sumerianText на символы
         const symbols = computed(() => props.sumerianText.trim().split(/\s+/));
 
@@ -82,51 +101,75 @@ export default defineComponent({
             // Регулярное выражение захватывает:
             // 1. Слова, возможно содержащие скобки
             // 2. Разделители: дефисы и подчёркивания
-            const regex = /([^\s-_]+)|([-_])/g;
+            // 3. Пробелы между словами — тоже разделители, иначе слова слипаются
+            const regex = /([^\s-_]+)|([-_])|(\s+)/g;
             const result: Token[] = [];
             let match;
             let groupIndex = 0;
 
-            while ((match = regex.exec(props.transliterationText)) !== null) {
-                const [, word, separator] = match;
+            while ((match = regex.exec(props.transliterationText.trim())) !== null) {
+                const [, word, separator, space] = match;
                 if (word) {
                     result.push({ value: word, type: 'word', groupIndex });
                     groupIndex++;
                 } else if (separator) {
                     result.push({ value: separator, type: 'separator' });
+                } else if (space) {
+                    result.push({ value: ' ', type: 'separator' });
                 }
             }
             return result;
         });
 
-        // Группируем символы на основе morphemeToSymbolIndices
-        const symbolGroups = computed<string[][]>(() => {
-            const groups: string[][] = [];
+        // Сколько клинописных знаков занимает морфема: сама морфема плюс по одному
+        // знаку на каждый детерминатив в скобках, например (d)inana → 𒀭 𒈹.
+        // «(?)» — пометка неуверенности, а не знак.
+        const signCount = (morpheme: string): number =>
+            1 + (morpheme.match(/\(([^)]*)\)/g) ?? []).filter(d => d !== '(?)').length;
+
+        // Группы знаков по морфемам. Если сопоставление не сходится,
+        // показываем все знаки без привязки к транслитерации (linked = false).
+        const mapping = computed<{ groups: string[][]; linked: boolean }>(() => {
+            const all = symbols.value;
+            const words = tokens.value.filter(isWordToken);
+
             if (props.morphemeToSymbolIndices.length > 0) {
-                props.morphemeToSymbolIndices.forEach(indices => {
-                    const group = indices.map(index => symbols.value[index]).filter(Boolean);
-                    groups.push(group);
-                });
+                const groups = props.morphemeToSymbolIndices.map(indices =>
+                    indices.map(index => all[index]).filter(Boolean)
+                );
+                const used = props.morphemeToSymbolIndices.flat().length;
+                if (groups.length === words.length && used === all.length) {
+                    return { groups, linked: true };
+                }
             } else {
-                // Если нет явного соответствия, сопоставляем по порядку
-                let currentIndex = 0;
-                tokens.value.forEach(token => {
-                    if (token.type === 'word') {
-                        const symbol = symbols.value[currentIndex];
-                        if (symbol) {
-                            groups.push([symbol]);
-                        }
-                        currentIndex++;
-                    }
-                });
+                const groups: string[][] = [];
+                let cursor = 0;
+                for (const word of words) {
+                    const n = signCount(word.value);
+                    groups.push(all.slice(cursor, cursor + n));
+                    cursor += n;
+                }
+                if (cursor === all.length) {
+                    return { groups, linked: true };
+                }
             }
-            return groups;
+
+            if (import.meta.env.DEV) {
+                console.warn(
+                    'Знаки и морфемы не сопоставляются, подсветка для строки отключена:',
+                    props.transliterationText
+                );
+            }
+            return { groups: all.map(symbol => [symbol]), linked: false };
         });
+
+        const symbolGroups = computed(() => mapping.value.groups);
+        const linked = computed(() => mapping.value.linked);
 
         const hoveredIndex = ref<number | null>(null);
 
         const setHoveredIndex = (index: number) => {
-            hoveredIndex.value = index;
+            if (linked.value) hoveredIndex.value = index;
         };
 
         const clearHoveredIndex = () => {
@@ -194,25 +237,12 @@ export default defineComponent({
             return parts;
         };
 
-        // Проверяем соответствие количества символов и групп морфем
-        watch(
-            () => symbolGroups.value.length !== tokens.value.filter(t => t.type === 'word').length,
-            (notEqual) => {
-                if (notEqual) {
-                    console.warn(
-                        'Количество символов и морфем в транслитерации не совпадает.',
-                        'Символов:', symbolGroups.value.length,
-                        'Морфем:', tokens.value.filter(t => t.type === 'word').length
-                    );
-                }
-            },
-            { immediate: true }
-        );
-
         return {
+            tilesEl,
             symbols,
             tokens,
             symbolGroups,
+            linked,
             hoveredIndex,
             setHoveredIndex,
             clearHoveredIndex,
@@ -227,61 +257,64 @@ export default defineComponent({
 .sumerian-transliteration-container {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 14px;
 }
 
+/* Знаки стоят свободно, без рамок; группа знаков одной морфемы — одно слово */
 .sumerian-text {
-    font-size: 24px;
-    color: var(--sumerian-text-color);
-    line-height: 1.5;
-    letter-spacing: 0.1em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1em 0.42em;
+    font-family: var(--font-cuneiform);
+    font-size: var(--fs-cuneiform);
+    line-height: 1.25;
+    color: var(--ink);
 }
 
-.transliteration-text {
-    font-size: 16px;
-    color: var(--transliteration-color);
-    line-height: 1.5;
-}
-
-.sumerian-text span {
+.tile {
     cursor: pointer;
-    transition: color 0.3s ease;
-    margin-right: 8px;
-}
-
-.transliteration-text span {
-    transition: background-color 0.3s ease;
-    cursor: pointer;
-    /* Добавлено для интерактивности */
+    transition: color 0.2s ease;
 }
 
 .highlighted-symbol {
-    color: var(--primary-color);
+    color: var(--clay);
+}
+
+.transliteration-text {
+    font-family: var(--font-mono);
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink);
+}
+
+.transliteration-text span {
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .highlighted-translit {
-    background-color: yellow;
-    padding: 2px 4px;
-    border-radius: 4px;
-    color: var(--highlighted-translit-text-color);
+    color: var(--clay);
 }
 
-sub {
-    font-size: 0.75em;
-    vertical-align: sub;
-    color: var(--primary-color);
+.highlighted-translit sub,
+.highlighted-translit sup {
+    color: inherit;
 }
 
+sub,
 sup {
-    font-size: 0.75em;
-    vertical-align: super;
-    color: var(--primary-color);
+    color: var(--clay);
 }
 
-/* Стили для разделителей */
 .transliteration-text span.separator {
     cursor: default;
     background-color: transparent;
-    color: var(--transliteration-color);
+    color: var(--ink-3);
+}
+
+/* Строки, где знаки не сопоставлены с морфемами: без интерактива */
+.unlinked .tile,
+.unlinked .transliteration-text span {
+    cursor: default;
 }
 </style>

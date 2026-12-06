@@ -1,87 +1,87 @@
 /* src/assets/styles/HeaderStyles.css */
 
-/* Стили для Header */
 .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px;
-  background-color: var(--background-color);
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: var(--gutter);
+  align-items: baseline;
+  padding: 14px var(--gutter);
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
-.header-left h1 {
+.title {
   margin: 0;
-  font-size: 24px;
-  color: var(--primary-color);
+  font: inherit;
+  color: var(--ink);
 }
 
-.header-right {
+.home {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home:hover {
+  color: var(--clay);
+}
+
+.incipit {
+  font-family: var(--font-mono);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.controls {
   display: flex;
-  align-items: center;
+  align-items: baseline;
+  gap: 6px;
+  white-space: nowrap;
 }
 
-/* Кнопка переключения темы */
-.toggle-theme {
+.text-toggle {
+  padding: 0;
+  border: 0;
   background: none;
-  border: none;
   cursor: pointer;
-  padding: 8px;
-  margin-left: 16px;
-  transition: transform 0.3s ease;
+  font-size: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--ink-3);
+  transition: color 0.2s ease;
 }
 
-.toggle-theme:hover {
-  transform: scale(1.1);
+.text-toggle:hover {
+  color: var(--ink);
 }
 
-.toggle-theme img {
-  width: 24px;
-  height: 24px;
+.text-toggle.active {
+  color: var(--ink);
 }
 
-/* Стили для переключателя языка */
-.language-switcher {
-  position: relative;
-  display: flex;
-  background-color: #e0e0e0;
-  border-radius: 16px;
-  padding: 4px;
-  margin-left: 16px;
+.slash,
+.sep {
+  color: var(--ink-3);
 }
 
-.highlight {
-  position: absolute;
-  top: 4px;
-  bottom: 4px;
-  left: 0;
-  background-color: #6200ee; /* Цвет подсветки */
-  border-radius: 12px;
-  z-index: 0;
-  will-change: transform;
+.sep {
+  margin: 0 4px;
 }
 
-.language-button {
-  background: none;
-  border: none;
-  padding: 8px 16px;
-  cursor: pointer;
-  border-radius: 12px;
-  transition: color 0.3s ease;
-  font-size: 16px;
-  z-index: 1;
-}
+@media (max-width: 760px) {
+  .header {
+    grid-template-columns: 1fr auto;
+    row-gap: 4px;
+  }
 
-.language-button.active {
-  color: #ffffff;
-  font-weight: bold;
-}
+  .incipit {
+    display: none;
+  }
 
-.language-button:not(.active) {
-  color: #000000;
-}
-
-/* Убедимся, что кнопки языка не влияют на расположение иконок */
-.header-right .language-button img {
-  filter: none; /* Убираем фильтр, если иконки есть */
+  .header > .cell:nth-child(3) {
+    display: none;
+  }
 }

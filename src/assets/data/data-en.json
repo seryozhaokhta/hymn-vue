@@ -11,8 +11,8 @@
             "word_by_word": "lady me all-of day shine-that",
             "simplified": "nin me šara u dalla ea"
           },
-          "translation": "Lady of all me, resplendent daylight",
-          "explanation": "The first two words of the poem, nin and me, are both keywords that play a crucial role throughout the text. The word nin, 'lady,' recurs at regular frequencies, mostly to open or close a section of the poem. Note that šar2, 'all,' can also mean 'countless.' One manuscript renders the line as: 'lady of sweet (du10) me'; this is likely due to a graphic confusion of the two signs šar2 and du10, which look almost identical."
+          "translation": "Lady of all me, resplendent daylight,",
+          "explanation": "The poem opens with two keywords, nin and me, that run through the whole text. Nin, “lady,” comes back at regular intervals, mostly to open or close a section. Šar2, “all,” can also mean “countless.” One manuscript has “lady of sweet (du10) me”: the signs šar2 and du10 look almost identical, so a scribe probably mixed them up."
         },
         {
           "number": "2",
@@ -22,8 +22,8 @@
             "word_by_word": "woman true terrifying_light carry-that beloved An Urash-of",
             "simplified": "munus zi melam guru kiaĝ An Uraša"
           },
-          "translation": "Righteous woman, laden with a terrifying light, loved by An and Urash",
-          "explanation": "An and Urash are the deified forms of heaven and earth, respectively. The me-lam2 is the awe-inducing halo of light that surrounds gods and other supernatural beings. Zgoll (301–302) notes that the signs munus zi, 'righteous woman,' also form an archaic spelling of the word zirru, which was one of Enheduana’s titles as high priestess. The writing of the word zirru had since changed into nunuz-zi, but it is possible that the older form lingered in the background, instilling a connection between Inana and Enheduana herself."
+          "translation": "righteous woman, laden with a terrifying light, loved by An and Urash,",
+          "explanation": "An and Urash are heaven and earth as gods. The me-lam2 is the halo of terrifying light around gods and other supernatural beings. Zgoll (301–302) points out that the signs munus zi, “righteous woman,” are also an archaic spelling of zirru, one of Enheduana’s titles as high priestess. By her time zirru was written nunuz-zi, but the older spelling may still have echoed in the background, linking Inana to Enheduana herself."
         },
         {
           "number": "3",
@@ -33,8 +33,8 @@
             "word_by_word": "nugig An-of jewels?-bound? great-of",
             "simplified": "nugig Ana suh? keše? galgala"
           },
-          "translation": "nugig of An, she of the great jewels",
-          "explanation": "The nugig was originally a designation for a wetnurse or midwife, often of high status and sometimes affiliated with a temple. It is used as an epithet for Inana and other goddesses, but its meaning was confused already in antiquity: for the history of the term, see Brisch. The reading of the signs MUŠ3 KEŠ2 is unclear. Zgoll, Foster, and Black et al. take it to mean 'pectoral jewels,' an emblem of power worn on the breast. Attinger understands it as 'bound' (keše2) 'coronets' (suh10): the phrase would then mean 'she to whom the great coronets are bound,' that is, 'she who holds the great coronets.'"
+          "translation": "nugig of An, she of the great jewels,?",
+          "explanation": "A nugig was originally a wetnurse or midwife, often of high rank and sometimes attached to a temple. The word became an epithet of Inana and other goddesses, but its meaning was blurred already in antiquity; Brisch traces its history. The reading of the signs MUŠ3 KEŠ2 is unclear. Zgoll, Foster and Black et al. read “pectoral jewels,” an emblem of power worn on the chest. Attinger reads “bound” (keše2) “coronets” (suh10): “she to whom the great coronets are bound,” that is, “she who holds the great coronets.”"
         },
         {
           "number": "4",
@@ -44,8 +44,8 @@
             "word_by_word": "crown righteous loves en-ship suitable_for-that",
             "simplified": "aga zide kiaĝ namena tuma"
           },
-          "translation": "she who loves the righteous crown, who is suitable for en-ship",
-          "explanation": "The en-ship can refer to the position of either a political ruler or a high priestess—en can mean both. The second part of the line is here taken to describe Inana, but it could also describe the crown, as in: 'She who loves the righteous crown that befits the high priestess.' The ambiguity may be intentional, again implying a connection between Inana and Enheduana herself, who was the en of Nanna."
+          "translation": "she who loves the righteous crown, who is suitable for en-ship,",
+          "explanation": "En can mean both a political ruler and a high priestess, so “en-ship” covers both. Here the second half of the line describes Inana, but it could also describe the crown: “she who loves the righteous crown that befits the high priestess.” The ambiguity may be deliberate, linking Inana once more to Enheduana, who was the en of Nanna."
         },
         {
           "number": "5",
@@ -55,8 +55,8 @@
             "word_by_word": "me seven-its take-that",
             "simplified": "me iminbi šu sa duga"
           },
-          "translation": "who has taken hold of its seven me",
-          "explanation": "The number 'seven' is not necessarily to be taken literally: it hints at Inana’s many me (which, as noted in line 1, are innumerable), but also signposts the poetic structure of the following section, which consists of stanzas of seven lines, introduced by the phrase nin-ĝu10, 'my lady.'"
+          "translation": "who has taken hold of its seven me!",
+          "explanation": "“Seven” need not be taken literally. It hints at Inana’s many me (countless, as line 1 says) and also announces the shape of the next section: stanzas of seven lines, each opened by nin-ĝu10, “my lady.”"
         },
         {
           "number": "6",
@@ -66,8 +66,8 @@
             "word_by_word": "lady-my me great-of guardian-their you-are",
             "simplified": "ninĝu me galgala saĝkešebi zaemen"
           },
-          "translation": "My lady! Of the great me, you are their guardian",
-          "explanation": "This is the first appearance of the phrase nin-ĝu10, 'my lady,' which in this section introduces a new stanza."
+          "translation": "My lady! Of the great me, you are their guardian:",
+          "explanation": "The first appearance of nin-ĝu10, “my lady,” which opens each new stanza in this section."
         },
         {
           "number": "7",
@@ -75,10 +75,10 @@
           "transliterations": {
             "transliteration": "me mu-e-il2 me šu-zu-še3 mu-e-la2",
             "word_by_word": "me lift me hand-your-to hang",
-            "simplified": "me mueil me šuzuše me muela"
+            "simplified": "me mueil me šuzuše muela"
           },
-          "translation": "You have lifted the me, you have hung the me from your hand",
-          "explanation": "Here as elsewhere, the me are depicted as physical objects, hanging from Inana’s hand perhaps like beads on a string."
+          "translation": "You have lifted the me, you have hung the me from your hand,",
+          "explanation": "Here, as elsewhere, the me are physical objects: they hang from Inana’s hand, perhaps like beads on a string."
         },
         {
           "number": "8",
@@ -88,8 +88,8 @@
             "word_by_word": "me gather me breast-your-at clutch",
             "simplified": "me mueur me gabaza me bitab"
           },
-          "translation": "You have gathered the me, you have clutched the me to your breast",
-          "explanation": "This heavily patterned couplet (me–verb–me–body part–verb) is also structured by a heavy alliteration on m-, with all but the last verb beginning with mu-."
+          "translation": "You have gathered the me, you have clutched the me to your breast.",
+          "explanation": "A tightly patterned couplet (me – verb – me – body part – verb), held together by alliteration on m-: every verb but the last begins with mu-."
         },
         {
           "number": "9",
@@ -99,8 +99,8 @@
             "word_by_word": "ušumgal–like mountain-upon venom give",
             "simplified": "ušumgalgin kura uš baešum"
           },
-          "translation": "Like an ušumgal, you have deposited venom on the foreign land",
-          "explanation": "The ušumgal, often translated 'basilisk' or 'dragon,' is a giant horned serpent with fangs and (evidently) a venomous spit. A relief depicting a similar creature, the mušhuššu, gives us an idea of what they were thought to look like."
+          "translation": "Like an ušumgal, you have deposited venom on the foreign land,",
+          "explanation": "The ušumgal, often translated “basilisk” or “dragon,” is a giant horned serpent with fangs and, evidently, a venomous spit. A relief of a similar creature, the mušhuššu, shows what such beasts were thought to look like."
         },
         {
           "number": "10",
@@ -110,8 +110,8 @@
             "word_by_word": "Ishkur-like place shout-that-your-in Ashnan not-exist",
             "simplified": "Iškurgin ki še giaza Ašnan labašiĝal"
           },
-          "translation": "like Ishkur, where you shout, Ashnan disappears before you",
-          "explanation": "Ishkur is the god of storms and Ashnan the goddess of grain. The line compares Inana’s howl to a storm that flattens the farmland, by either bending the grain stalks or wrenching them from the ground."
+          "translation": "like Ishkur, where you shout, Ashnan disappears before you.",
+          "explanation": "Ishkur is the god of storms, Ashnan the goddess of grain. Inana’s howl is a storm that flattens the fields, bending the stalks or tearing them out of the ground."
         },
         {
           "number": "11",
@@ -121,8 +121,8 @@
             "word_by_word": "flood mountain-its-from stream",
             "simplified": "amaru kurbita ede"
           },
-          "translation": "Flood that streams down from these mountains",
-          "explanation": "Since kur can also mean 'foreign land,' the line may refer to Inana as a destructive force descending upon the enemy, but the preposition -ta, 'from,' makes it more likely that mountains are meant."
+          "translation": "Flood that streams down from these mountains,",
+          "explanation": "Kur can also mean “foreign land,” so the line might show Inana crashing down on the enemy. But the ending -ta, “from,” makes mountains the likelier reading."
         },
         {
           "number": "12",
@@ -132,19 +132,8 @@
             "word_by_word": "foremost heaven earth-on Inana-their-are",
             "simplified": "saĝkal an kia Inanabimen"
           },
-          "morpheme_to_symbol_indices": [
-            [0],
-            [1],
-            [2],
-            [3],
-            [4],
-            [5],
-            [6],
-            [7],
-            [8]
-          ],
-          "translation": "supreme in heaven and earth: you are their Inana",
-          "explanation": "The ending of the line is striking, especially since Inana is almost never referred to by name in this poem. Various interpretations are possible. The word Inana could also mean 'goddess' in general, leading to translations such as 'you are their goddess.'"
+          "translation": "supreme in heaven and earth: you are their Inana.",
+          "explanation": "A striking ending, all the more because Inana is almost never named in this poem. It can be read in several ways: inana can also mean simply “goddess,” giving “you are their goddess.”"
         }
       ]
     },
@@ -155,12 +144,12 @@
           "number": "13",
           "sumerian_text": "𒉈 𒉈 𒉈 𒊏 𒌦 𒂊 𒀀𒀭 𒂷",
           "transliterations": {
-            "transliteration": "izi bar7 bar7 ra kalam e šeĝ3 ĝa2",
+            "transliteration": "izi bar7-bar7-ra kalam-e šeĝ3-ĝa2",
             "word_by_word": "fire blaze-that land-upon rain-that",
             "simplified": "izi barbara kalame šeĝa"
           },
           "translation": "Blazing fire raining on the land!",
-          "explanation": "In this section, every seventh line begins with nin-ĝu10, “my lady,” except this line, where the expected phrase is replaced by another kind of repetition: the threefold repetition of the cuneiform sign ne."
+          "explanation": "In this section every seventh line begins with nin-ĝu10, “my lady” — except this one. The expected phrase gives way to another kind of repetition: the cuneiform sign ne three times in a row."
         },
         {
           "number": "14",
@@ -171,7 +160,7 @@
             "simplified": "Ane me šuma nin ura ua"
           },
           "translation": "She to whom An gave the me, lady riding on lions,",
-          "explanation": "Here, in l. 128 below, and in l. 23 of the Hymn, the word ur, which generally means 'beast' or 'dog,' seems to refer to lions, which is the animal most often associated with Inana. Note also the play on sounds at the end of the line: ura ua."
+          "explanation": "Here, in line 127 below and in line 23 of the Hymn, ur, usually “beast” or “dog,” seems to mean lions — the animal most often tied to Inana. Listen also to the sound play at the end of the line: ura ua."
         },
         {
           "number": "15",
@@ -182,7 +171,7 @@
             "simplified": "inim ku Anata inim dudu"
           },
           "translation": "who, by the holy order of An, gives orders.",
-          "explanation": "The syntactical structure of the line is difficult—see the discussion in Attinger—but however one understands the grammar, it must refer to An empowering Inana to give orders. As in l. 13, the same cuneiform sign, here ka, is used three times in a row, representing different sounds."
+          "explanation": "The syntax is hard (see Attinger’s discussion), but however one parses it, the line says that An gives Inana the power to command. As in line 13, one sign — here ka — appears three times in a row, each time for a different sound."
         },
         {
           "number": "16",
@@ -193,7 +182,7 @@
             "simplified": "biluda galgala niĝzu aba munzu"
           },
           "translation": "Who can understand the great rites that are your possession?",
-          "explanation": "Much as with the me, the 'rites' mentioned in this line are best understood as activities that must be performed over and over again to keep the cosmos aright: other possible translations of biluda include 'duties' and 'ordinances.' The line thus makes the point that Inana plays a crucial, but unfathomable role in maintaining the world order—including the destruction of enemy lands. Note also the play on the syllable zu, which means first 'your' and then 'to know' (another play on the same syllable comes in l. 27)."
+          "explanation": "Like the me, the “rites” are acts that must be repeated again and again to keep the cosmos in order; biluda can also be translated “duties” or “ordinances.” Inana thus plays a crucial but unfathomable part in keeping the world order — including the destruction of enemy lands. The syllable zu means first “your” and then “to know” (another play on it comes in line 27)."
         },
         {
           "number": "17",
@@ -204,18 +193,18 @@
             "simplified": "kur gulgul ude a baešum"
           },
           "translation": "Destroyer of mountains, you give force to the storm.",
-          "explanation": "This couplet is tightly constructed. In the previous line, the second word was gal-gal, 'great'; here, it is gul-gul, 'to destroy.' In the previous line, the second-to-last word was aba,'who'; here, that same sound is split into two words, a2, 'force,' and the prefix ba– in 'you give.' Note that the description of Inana as 'destroyer of mountains' alludes to the myth of Inana and Ebih."
+          "explanation": "A tightly built couplet. In the previous line the second word was gal-gal, “great”; here it is gul-gul, “to destroy.” There the second-to-last word was aba, “who”; here the same sound splits into a2, “force,” and the prefix ba- in “you give.” “Destroyer of mountains” alludes to the myth of Inana and Ebih."
         },
         {
           "number": "18",
           "sumerian_text": "𒆠 𒉘 𒀭 𒂗 𒆤 𒇲 𒌦 𒈠 𒉎 𒈪 𒅔 𒊑",
           "transliterations": {
-            "transliteration": "ki-aĝ2 d^en-lil2-la2 kalam-ma ni2 mi-in-ri",
+            "transliteration": "ki-aĝ2 (d)en-lil2-la2 kalam-ma ni2 mi-in-ri",
             "word_by_word": "beloved Enlil-of land-in fear impose",
             "simplified": "kiaĝ Enlila kalama ni minri"
           },
           "translation": "Beloved by Enlil, you impose fear on the land.",
-          "explanation": "Beside 'impose,' ri can also mean 'to inject' or 'to pour.'"
+          "explanation": "Besides “impose,” ri can mean “to inject” or “to pour.”"
         },
         {
           "number": "19",
@@ -225,8 +214,8 @@
             "word_by_word": "command An-of-at stand",
             "simplified": "aĝa Anake baguben"
           },
-          "translation": "At the command of Enlil, you stand ready.",
-          "explanation": "Note the symmetry with the previous line: both begin with the sequence word-deity-of, and both have aĝ2as their second sign."
+          "translation": "At the command of An, you stand ready.",
+          "explanation": "The line mirrors the previous one: both begin with word – deity – of, and in both aĝ2 is the second sign."
         }
       ]
     },
@@ -242,7 +231,7 @@
             "simplified": "ninĝu zapaĝzuše kur igigurume"
           },
           "translation": "My lady! The enemy land bends at your battle cry.",
-          "explanation": "A new section is introduced by the repetition of nin-ĝu10."
+          "explanation": "nin-ĝu10, “my lady,” comes again and opens a new section."
         },
         {
           "number": "21",
@@ -253,7 +242,7 @@
             "simplified": "ni melam uluda namlu-ulu"
           },
           "translation": "When humanity, (fleeing) from fear, terrifying light, and storms",
-          "explanation": "Note the play on u18-lu, which means 'storm,' but which also forms part of the word 'humanity.' The u18-lu is in some texts identified as the south wind, which in southern Iraq was a sandstorm blowing in from the Arabian desert."
+          "explanation": "A play on u18-lu: it means “storm,” but it is also part of the word for “humanity.” Some texts identify the u18-lu as the south wind, which in southern Iraq was a sandstorm blowing in from the Arabian desert."
         },
         {
           "number": "22",
@@ -264,7 +253,7 @@
             "simplified": "niĝmeĝar ĝiribi umuregub"
           },
           "translation": "stood before you in silence,",
-          "explanation": "This is the third line in a row to start with the sound ni; note also the similarity with the previous line: ni-me vs. niĝme. The expression ĝiri_gub, 'to walk the foot,' is unclear: it might mean 'to walk' or 'to stand in attendance.'"
+          "explanation": "The third line in a row to begin with the sound ni, and it echoes the previous line: ni-me against niĝme. The expression ĝiri_gub, “to set the foot,” is unclear: it might mean “to walk” or “to stand in attendance.”"
         },
         {
           "number": "23",
@@ -286,7 +275,7 @@
             "simplified": "idub erake ĝal marabtaka"
           },
           "translation": "the threshold of tears is opened for you.",
-          "explanation": "This and the following two lines end with verbs that include the prefix -ra-, 'for you,' in a subtle form of epistrophe (the repetition of a word at the end of the line)."
+          "explanation": "This line and the next two end with verbs carrying the prefix -ra-, “for you”: a quiet epistrophe, the repetition of a word at the end of each line."
         },
         {
           "number": "25",
@@ -297,7 +286,7 @@
             "simplified": "e anir galgala silaba muredu"
           },
           "translation": "they walk on the road to the house of great grief for you,",
-          "explanation": "Because of the verbal tense, Zgoll argues that the previous two lines should be read as an interjected clause, and that the sentence beginning in l. 21 ends here."
+          "explanation": "Because of the verb’s tense, Zgoll reads the two previous lines as an aside: the sentence that began in line 21 ends here."
         },
         {
           "number": "26",
@@ -308,7 +297,7 @@
             "simplified": "igi meta niĝ maratasig"
           },
           "translation": "before battle, (their) possessions are sacked for you.",
-          "explanation": "By Inana’s power, the grieving people are made to surrender all that they own without putting up a fight."
+          "explanation": "Inana’s power makes the grieving people give up all they own without a fight."
         },
         {
           "number": "27",
@@ -319,7 +308,7 @@
             "simplified": "ninĝu a niza zuzu iku"
           },
           "translation": "My lady! The strength you have can eat through teeth.?",
-          "explanation": "A new section is introduced by the repetition of nin-ĝu10. This is a difficult line, and the ancient scribes were clearly confused about it."
+          "explanation": "nin-ĝu10 opens a new section. A hard line — the ancient scribes were clearly puzzled by it too."
         },
         {
           "number": "28",
@@ -330,7 +319,7 @@
             "simplified": "u dudugin idududen"
           },
           "translation": "You charge like the charging storm,",
-          "explanation": "The reduplication of the verbal root (du7-du7) in Sumerian indicates an ongoing movement, and this redoubling is used for full aural effect in this and the following three lines."
+          "explanation": "Doubling a verb root (du7-du7) in Sumerian marks ongoing motion, and this line and the next three use the doubling for its full sound."
         },
         {
           "number": "29",
@@ -341,18 +330,18 @@
             "simplified": "u gu rarada imdabraran"
           },
           "translation": "you roar with the roaring storm,",
-          "explanation": "The line continues the doubled doubling introduced in the previous line, here of ra-ra."
+          "explanation": "The doubling goes on, now with ra-ra."
         },
         {
           "number": "30",
           "sumerian_text": "𒀭 𒅎 𒁕 𒅲 𒈬 𒁕 𒀭 𒄄 𒄄 𒅔",
           "transliterations": {
-            "transliteration": "diškur-da še27_mu-da-an-gi4-gi4-in",
+            "transliteration": "(d)iškur-da še27_mu-da-an-gi4-gi4-in",
             "word_by_word": "Ishkur-with shout",
             "simplified": "Iškurda še mudangigin"
           },
           "translation": "you shout with Ishkur.",
-          "explanation": "The formulation recalls l. 10, where Inana’s shout (še27_gi4) is also compared to Ishkur, the storm god."
+          "explanation": "Recalls line 10, where Inana’s shout (še27_gi4) is also likened to Ishkur, the storm god."
         },
         {
           "number": "31",
@@ -363,7 +352,7 @@
             "simplified": "imhul-imhulda imdakušuden"
           },
           "translation": "You exhaust yourself with each hurricane,",
-          "explanation": "The theme of redoubling is marvelously continued here. The reduplication of a noun in Sumerian makes it plural, often a comprehensive plural."
+          "explanation": "The doubling carries on beautifully. A doubled noun in Sumerian is a plural, often an all-embracing one: every hurricane."
         },
         {
           "number": "32",
@@ -374,7 +363,7 @@
             "simplified": "ĝiriza nukušu imsi"
           },
           "translation": "but your feet are filled with tirelessness.",
-          "explanation": "That is, even as she tires herself out, Inana is endlessly refreshed."
+          "explanation": "Even as she wears herself out, Inana is endlessly renewed."
         },
         {
           "number": "33",
@@ -385,7 +374,7 @@
             "simplified": "balaĝ anirata ilu imdabbe"
           },
           "translation": "With a harp of grief, they perform the lamentation.",
-          "explanation": "The balaĝ was a musical instrument used to accompany ritual lamentations."
+          "explanation": "The balaĝ was an instrument, probably a harp or a drum, played during ritual laments."
         }
       ]
     },
@@ -396,39 +385,23 @@
           "number": "34",
           "sumerian_text": "𒊩𒌆 𒈬 𒀭 𒀀 𒉣 𒈾 𒀭 𒃲 𒃲 𒂊 𒉈",
           "transliterations": {
-            "transliteration": "nin-ĝu10 da-nun-na diĝir gal-gal-e-ne",
+            "transliteration": "nin-ĝu10 (d)a-nun-na diĝir gal-gal-e-ne",
             "word_by_word": "lady-my Anuna gods great",
             "simplified": "ninĝu Anuna diĝir galgalene"
           },
           "translation": "My lady! The Anuna, the great gods,",
-          "explanation": "A new section is again introduced by the repetition of nin-ĝu10. The Anuna are the highest circle of gods in the Sumerian pantheon."
+          "explanation": "nin-ĝu10 again opens a new section. The Anuna are the highest circle of gods in the Sumerian pantheon."
         },
         {
           "number": "35",
           "sumerian_text": "𒋢 𒁷 𒄷 𒊑 𒀀 𒁶 𒇯 𒉈 𒈬 𒂊 𒅆 𒅁 𒊏 𒀸",
           "transliterations": {
-            "transliteration": "su-din (mušen) dal-a-gen7 du6-de3 mu-e-ši-ib-ra-aš",
+            "transliteration": "su-din(mušen) dal-a-gen7 du6-de3 mu-e-ši-ib-ra-aš",
             "word_by_word": "bats fly-that-like mounds-to flutter",
             "simplified": "sudin dalagen dude muešibraš"
           },
-          "morpheme_to_symbol_indices": [
-            [0],
-            [1],
-            [2],
-            [3],
-            [4],
-            [5],
-            [6],
-            [7],
-            [8],
-            [9],
-            [10],
-            [11],
-            [12],
-            [13]
-          ],
           "translation": "flying like bats, flutter to the ruin mounds because of you,",
-          "explanation": "The word braš, translated here as 'flutter,' is very rare: it is a loanword from Akkadian naprušu that became an unusual construction in Sumerian."
+          "explanation": "Braš, translated here as “flutter,” is very rare: a loan from Akkadian naprušu, “to fly,” that became an odd construction in Sumerian."
         },
         {
           "number": "36",
@@ -439,7 +412,7 @@
             "simplified": "igi hušaza labasugešam"
           },
           "translation": "as they could not withstand your terrifying gaze.",
-          "explanation": "This line begins a set of three symmetrical units, all focused on Inana’s wrath."
+          "explanation": "This line opens a set of three symmetrical units, all about Inana’s wrath."
         },
         {
           "number": "37",
@@ -450,7 +423,7 @@
             "simplified": "saĝki hušaza saĝ numundeĝaĝa"
           },
           "translation": "No one can oppose your terrifying visage.",
-          "explanation": "The line has a play on the syllable saĝ, which begins the two halves of the line: first as a part of the word for 'face,' then of the word 'oppose.'"
+          "explanation": "A play on the syllable saĝ, which starts both halves of the line: first as part of the word for “face,” then of the word “to oppose.”"
         },
         {
           "number": "38",
@@ -461,7 +434,7 @@
             "simplified": "ša ibaza aba ibtenten"
           },
           "translation": "Your angry heart—who can soothe it?",
-          "explanation": "The heart was generally thought to be the seat of the mood and mind, and since an angry heart was a hot heart, to 'cool' someone’s heart was to calm them."
+          "explanation": "The heart was the seat of mood and mind. An angry heart was a hot heart, so to “cool” someone’s heart was to calm them."
         },
         {
           "number": "39",
@@ -472,7 +445,7 @@
             "simplified": "ša hulĝalaza tentebi maham"
           },
           "translation": "Your wicked heart—to soothe it is overwhelming.",
-          "explanation": "Enheduana again refers to her task (praising and soothing Inana) as mah, 'mighty' or 'overwhelming,' in l. 64."
+          "explanation": "In line 64 Enheduana again calls her task — praising and soothing Inana — mah, “mighty” or “overwhelming.”"
         },
         {
           "number": "40",
@@ -483,18 +456,18 @@
             "simplified": "nin ur isa nin ša ihul"
           },
           "translation": "Lady, will this mood be sweetened? Lady, will this heart be pleased?",
-          "explanation": "The symmetries of the previous lines culminate in this highly compact line, which also rounds off the opening section."
+          "explanation": "The symmetries of the previous lines peak in this very compact line, which also closes the opening part of the poem."
         },
         {
           "number": "41",
           "sumerian_text": "𒌈 𒁀 𒉡 𒋼 𒂗 𒋼 𒂗 𒌉 𒃲 𒀭 𒂗𒍪 𒈾",
           "transliterations": {
-            "transliteration": "ib2-ba nu-te-en-te-en dumu gal dsuen-na",
+            "transliteration": "ib2-ba nu-te-en-te-en dumu gal (d)suen-na",
             "word_by_word": "angry-that not-cool child great Suen-of",
             "simplified": "iba nutenten dumu gal Suena"
           },
           "translation": "Your anger cannot be cooled, great daughter of Suen.",
-          "explanation": "Suen is an alternative name for Nanna. The new section is marked by a chiasm, consisting of an opening couplet, the destruction of a mountain, the destruction of a city, and a repetition of the initial couplet."
+          "explanation": "Suen is another name for Nanna. The next section is built as a chiasm: an opening couplet, the destruction of a mountain, the destruction of a city, and the opening couplet again."
         }
       ]
     },
@@ -510,18 +483,18 @@
             "simplified": "nin kura diriga aba kiza bantum"
           },
           "translation": "Lady, greater than the land, who can take away from your dominion?",
-          "explanation": "The line uses the word ki, 'place,' in an unusual metaphorical sense, translated here as 'dominion.' Zgoll also notes the question could equally be translated 'who can escape your dominion?'"
+          "explanation": "Ki, “place,” is used here in an unusual figurative sense, translated as “dominion.” Zgoll notes that the question could just as well mean “who can escape your dominion?”"
         },
         {
           "number": "43",
           "sumerian_text": "𒄯 𒊕 𒆠 𒍝 𒁀 𒂊 𒉈 𒁍 𒉈 𒀭 𒊺𒊺𒉪 𒃻 𒈪𒉭 𒁉",
           "transliterations": {
-            "transliteration": "hur-saĝ ki-za ba-e-de3-gid2-de3 dašnan niĝ2-gig-bi",
+            "transliteration": "hur-saĝ ki-za ba-e-de3-gid2-de3 (d)ašnan niĝ2-gig-bi",
             "word_by_word": "mountain place-your extend Ashnan prohibition-its",
             "simplified": "hursaĝ kiza baedegiden Ašnan niĝgigbi"
           },
           "translation": "You extended? your dominion over the mountain: Ashnan cannot be found there,",
-          "explanation": "The destruction of the mountain recalls the myth of Inana and Ebih, and Ashnan is used to refer metonymically to grain and the harvest."
+          "explanation": "The destruction of the mountain recalls the myth of Inana and Ebih. Ashnan stands for grain and the harvest."
         },
         {
           "number": "44",
@@ -532,7 +505,7 @@
             "simplified": "abulaba izi mueriri"
           },
           "translation": "its city gates were set on fire.",
-          "explanation": "Literally, 'fire was put on its city gates.'"
+          "explanation": "Literally, “fire was put on its city gates.”"
         },
         {
           "number": "45",
@@ -543,7 +516,7 @@
             "simplified": "iba uš marande uĝbi maranana"
           },
           "translation": "Because of you, blood flows in its canals; because of you, its people drink it.",
-          "explanation": "Two manuscripts have instead 'the people cannot drink,' drawing a different but equally painful consequence from the water having turned to blood."
+          "explanation": "Two manuscripts read “the people cannot drink” instead: a different but equally painful result of the water turning to blood."
         },
         {
           "number": "46",
@@ -553,8 +526,20 @@
             "word_by_word": "army-its together bring",
             "simplified": "uĝnimbi nibia marablahe"
           },
+          "morpheme_to_symbol_indices": [
+            [0, 1, 2, 3, 4],
+            [5],
+            [6],
+            [7],
+            [8],
+            [9],
+            [10],
+            [11],
+            [12],
+            [13]
+          ],
           "translation": "Its army, all together, is brought to you,",
-          "explanation": "Zgoll notes that ni2-bi-a, normally 'together,' can also be read 'in their fear' (both here and in the following lines); the ambiguity could easily be intentional."
+          "explanation": "Zgoll notes that ni2-bi-a, usually “together,” can also be read “in their fear,” here and in the next lines. The double meaning may well be deliberate."
         },
         {
           "number": "47",
@@ -565,7 +550,7 @@
             "simplified": "zukešebi nibia marabsile"
           },
           "translation": "its elite troops, all together, are disbanded for you,",
-          "explanation": "The word translated as 'elite troops' literally means 'the bound ones' (perhaps indicating professional soldiers as opposed to conscripts), which makes for an ironic fate: the bound are unbound."
+          "explanation": "“Elite troops” is literally “the bound ones,” perhaps professional soldiers as opposed to conscripts. Their fate is ironic: the bound are unbound."
         },
         {
           "number": "48",
@@ -576,7 +561,7 @@
             "simplified": "ĝuruš atukubi nibia marabsugeš"
           },
           "translation": "its strong men, all together, are presented to you.",
-          "explanation": "The word ĝuruš specifically means 'able-bodied man,' primarily meaning young men."
+          "explanation": "Ĝuruš means an able-bodied man, mostly a young one."
         },
         {
           "number": "49",
@@ -587,18 +572,18 @@
             "simplified": "iriba kienediba mir ibsi"
           },
           "translation": "Its city’s place of play is filled up by the storm,",
-          "explanation": "The ki-e-ne-di or 'place of merriment' was presumably a locale for dancing and drinking."
+          "explanation": "The ki-e-ne-di, “place of merriment,” was presumably where people danced and drank."
         },
         {
           "number": "50",
           "sumerian_text": "𒄨 𒊮 𒃶 𒁉 𒈂 𒂠 𒈠 𒊏 𒀊 𒊬 𒊑 𒌍",
           "transliterations": {
-            "transliteration": "ĝuruš ša3-gan-bi heše5-eš2? ma-ra-ab-sar-re-eš",
+            "transliteration": "ĝuruš ša3-gan-bi heše5-eš2(?) ma-ra-ab-sar-re-eš",
             "word_by_word": "men best-its bound chase",
             "simplified": "ĝuruš šaganbi hešeš? marabsareš"
           },
           "translation": "its best men, captive, are driven before you.",
-          "explanation": "It is uncertain how to transliterate the word rendered here as heše5-eš2—other possibilities include lu2še3 and heše5še3, but the meaning is clear enough: 'prisoner,' 'chained,' or the like."
+          "explanation": "It is unclear how to transliterate the word given here as heše5-eš2 — lu2še3 and heše5še3 are also possible — but the meaning is clear enough: “prisoner,” “chained” or the like."
         },
         {
           "number": "51",
@@ -608,8 +593,8 @@
             "word_by_word": "city country you-to not-say-that-is",
             "simplified": "iri kur zara libindugam"
           },
-          "translation": "To the city that did not say, 'The country belongs to you,'",
-          "explanation": "The text turns from the mountain to the city. Some manuscripts display a different understanding of this line: 'the enemy (kur2) city that did not say, ‘(we belong) to you.’'"
+          "translation": "To the city that did not say, “The country belongs to you,”",
+          "explanation": "The text turns from the mountain to the city. Some manuscripts read the line differently: “the enemy (kur2) city that did not say, ‘(we belong) to you.’”"
         },
         {
           "number": "52",
@@ -619,8 +604,8 @@
             "word_by_word": "father bear-your-to not-say-that-is",
             "simplified": "aya uguza libinešam"
           },
-          "translation": "that did not say, 'To your father,'",
-          "explanation": "The line literally reads, 'your birth father.' While unusual in English, the specification of Nanna as Inana’s birth father, or 'your father who bore you,' is conventional in Sumerian."
+          "translation": "that did not say, “To your father,”",
+          "explanation": "Literally, “your birth father.” Odd in English, but calling Nanna Inana’s birth father, “your father who begot you,” is a set phrase in Sumerian."
         },
         {
           "number": "53",
@@ -631,7 +616,7 @@
             "simplified": "inim kuzu bindu ki ĝirizu hebgi"
           },
           "translation": "your holy order was spoken: the place returned to your feet.",
-          "explanation": "This line concludes a fourfold repetition of the structure noun–noun–'your' (zu and za)."
+          "explanation": "This line completes a fourfold repetition of the pattern noun – noun – “your” (zu and za)."
         },
         {
           "number": "54",
@@ -642,7 +627,7 @@
             "simplified": "šaturbita ĝiri hebtanzer"
           },
           "translation": "Its womb is disturbed,?",
-          "explanation": "The reading and translation are debated, but Attinger's interpretation of 'womb' and 'slip' is followed here."
+          "explanation": "The reading and translation are debated; this version follows Attinger’s “womb” and “slip.”"
         },
         {
           "number": "55",
@@ -653,7 +638,7 @@
             "simplified": "munusbi damanita saga nandabe"
           },
           "translation": "its woman does not speak sweet words with her spouse,",
-          "explanation": "The line implies a connection between eloquence and eroticism, leading to the next line."
+          "explanation": "The line ties eloquence to desire, which leads into the next one."
         },
         {
           "number": "56",
@@ -664,7 +649,7 @@
             "simplified": "ĝiuna ad nandabgigi"
           },
           "translation": "at nighttime she does not consult with him,",
-          "explanation": "This line will be echoed later in the text, in l. 140."
+          "explanation": "This line will be echoed in line 140."
         },
         {
           "number": "57",
@@ -675,18 +660,18 @@
             "simplified": "niĝ ku šagana nammudanbure"
           },
           "translation": "she does not show him the pure things within her.",
-          "explanation": "The word ša3, 'heart' or 'inside,' and ku3, 'pure' or 'shining,' imply a deeper meaning related to emotions and inner beauty."
+          "explanation": "Ša3, “heart” or “inside,” and ku3, “pure” or “shining,” point to a deeper sense: feelings and inner beauty."
         },
         {
           "number": "58",
           "sumerian_text": "𒅇 𒄢 𒍣 𒍣 𒄿 𒌉 𒃲 𒀭 𒂗𒍪 𒈾",
           "transliterations": {
-            "transliteration": "u3-sun2 zi-zi-i dumu gal dsuen-na",
+            "transliteration": "u3-sun2 zi-zi-i dumu gal (d)suen-na",
             "word_by_word": "aurochs rear-that child great Suen-of",
             "simplified": "usun zizi dumu gal Suena"
           },
           "translation": "Rearing aurochs, great daughter of Suen.",
-          "explanation": "The aurochs is a now extinct breed of wild oxen, larger than domesticated cattle."
+          "explanation": "The aurochs is an extinct wild ox, larger than domestic cattle."
         },
         {
           "number": "59",
@@ -697,7 +682,7 @@
             "simplified": "nin anra diriga aba kiza bantum"
           },
           "translation": "Lady, greater than heaven, who can take away from your dominion?",
-          "explanation": "In this line, Inana is said to exceed the skies, an, symmetrically complementing her earlier association with the earth."
+          "explanation": "Here Inana surpasses the sky, an — a symmetrical answer to the earlier line about the earth."
         }
       ]
     },
@@ -713,7 +698,7 @@
             "simplified": "me zide nin gal ninene"
           },
           "translation": "Great lady of ladies, who, for the righteous me,",
-          "explanation": "The next section—an autobiographical passage in which Enheduana introduces herself—is again introduced by two of the keywords of the poem, nin and me. The text could also mean that Inana was born according to, not for, the 'righteous me,' since the me were also seen as the underlying patterns that regulate events."
+          "explanation": "The next section, where Enheduana introduces herself, again opens with two keywords of the poem, nin and me. The line could also mean that Inana was born according to the righteous me rather than for them: the me were also the patterns that govern events."
         },
         {
           "number": "61",
@@ -724,7 +709,7 @@
             "simplified": "ša kuta ea ama ugunir diriga"
           },
           "translation": "was born from a holy womb, who surpasses her own mother!",
-          "explanation": "Note the repetition of the words ša3 and ku3, which were also juxtaposed in l. 57. The self-referential announcement of the song which comes in l. 63–65 is immediately preceded by the theme of birth, especially given that Enheduana will (arguably) later describe herself as 'giving birth' to the poem."
+          "explanation": "Ša3 and ku3 stand side by side again, as in line 57. Right before the poem announces itself in lines 63–65 comes the theme of birth — fitting, since Enheduana will later (arguably) describe herself as giving birth to the poem."
         },
         {
           "number": "62",
@@ -735,7 +720,7 @@
             "simplified": "galzu igiĝal nin kurkura"
           },
           "translation": "Clever and prescient lady of the lands,",
-          "explanation": "The translation of igi-ĝal2 as 'prescient,' specifically (as opposed to the more general 'wise') follows Zgoll."
+          "explanation": "“Prescient” for igi-ĝal2, rather than the more general “wise,” follows Zgoll."
         },
         {
           "number": "63",
@@ -746,7 +731,7 @@
             "simplified": "ziĝal uĝ lua šir kuzu gamdu"
           },
           "translation": "of living beings and countless people—I will sing your holy song!",
-          "explanation": "Here, the 'I' of the poem first appears as an active subject, and the text refers to itself as the narrator announces that she will sing a hymn to Inana."
+          "explanation": "The poem’s “I” steps forward for the first time, and the text speaks of itself: the narrator announces that she will sing a hymn to Inana."
         },
         {
           "number": "64",
@@ -757,7 +742,7 @@
             "simplified": "diĝir zi mea tuma galbi dugazu maham"
           },
           "translation": "Righteous goddess, to whom the me are brought, it is overwhelming to exalt you.",
-          "explanation": "As in l. 39, Enheduana refers to the task she has set herself—praising and soothing Inana—as mah, 'mighty' or 'overwhelming.'"
+          "explanation": "As in line 39, Enheduana calls her task — praising and soothing Inana — mah, “mighty” or “overwhelming.”"
         },
         {
           "number": "65",
@@ -768,7 +753,7 @@
             "simplified": "ša sura munus zi ša dadaga mezu gamurabdu"
           },
           "translation": "Distant heart, righteous woman, shining heart! I will sing of your me.",
-          "explanation": "This is a clear instance of self-reference, since this poem is a song about the me. To have a 'distant heart' means to be inscrutable, a common description of the gods’ minds in Sumerian and Akkadian literature."
+          "explanation": "Clear self-reference: this poem is a song about the me. A “distant heart” is an inscrutable one, a common way of describing the minds of gods in Sumerian and Akkadian literature."
         }
       ]
     },
@@ -784,7 +769,7 @@
             "simplified": "ĝipar kuĝa humušinkuren"
           },
           "translation": "For you, I entered the holy ĝipar.",
-          "explanation": "The ĝipar was the residence of high priestesses within the temple complex. This line marks a turning point in the poem, where the narrator (Enheduana) reveals her identity."
+          "explanation": "The ĝipar was the residence of the high priestess inside the temple complex. A turning point: the narrator reveals who she is."
         },
         {
           "number": "67",
@@ -795,18 +780,18 @@
             "simplified": "enmen enheduanamen"
           },
           "translation": "I am the high priestess, I am Enheduana.",
-          "explanation": "In this striking line, Enheduana's name, meaning 'high priestess, ornament of heaven,' is revealed, linking her identity to her sacred role."
+          "explanation": "Enheduana reveals her name, which means “high priestess, ornament of heaven,” tying who she is to her sacred office."
         },
         {
           "number": "68",
           "sumerian_text": "𒄀 𒈠 𒁲 𒀊 𒉌 𒅍 𒊒 𒂰 𒇲 𒉌 𒅗",
           "transliterations": {
-            "transliteration": "gima-sa2-ab i3-gur3-ru asilal-la2 i3-du11",
+            "transliteration": "(gi)ma-sa2-ab i3-gur3-ru asilal-la2 i3-du11",
             "word_by_word": "carry-that joyful_hymns speak-that",
             "simplified": "masab iguru asilala idu"
           },
           "translation": "As I carried the basket, as I sang the hymns of joy,",
-          "explanation": "This line refers to a ritual basket used in temple offerings. The vowel symmetry between the two half-lines emphasizes the ritual action."
+          "explanation": "The basket is a ritual one, used for temple offerings. The vowels of the two half-lines mirror each other, stressing the ritual act."
         },
         {
           "number": "69",
@@ -817,7 +802,7 @@
             "simplified": "kisiga bibĝar ĝae numuntien"
           },
           "translation": "funeral offerings were presented—did I no longer live there?",
-          "explanation": "The ki-si3-ga, or kispu in Akkadian, were offerings for the dead. The line hints at Enheduana's feeling of being metaphorically 'dead' or removed from life."
+          "explanation": "The ki-si3-ga, kispu in Akkadian, were offerings for the dead. Enheduana hints that she feels dead herself, cut off from life."
         },
         {
           "number": "70",
@@ -828,7 +813,7 @@
             "simplified": "ude baten u mudabil"
           },
           "translation": "I came toward the light—the light burned me.",
-          "explanation": "The word u4 can mean both 'light' and 'tempest,' leading into the next line where shade becomes a storm. The symmetry of the line underscores the harsh transformation."
+          "explanation": "U4 means both “light” and “tempest,” which leads into the next line, where the shade turns into a storm. The symmetry of the line sharpens the reversal."
         },
         {
           "number": "71",
@@ -839,7 +824,7 @@
             "simplified": "ĝissune baten uluda imandul"
           },
           "translation": "I came toward the shade—it was covered in a storm.",
-          "explanation": "Here, the 'shade' is transformed into a storm, possibly indicating Enheduana's emotional turmoil or external challenges."
+          "explanation": "The shade becomes a storm — perhaps Enheduana’s inner turmoil, perhaps the dangers around her."
         },
         {
           "number": "72",
@@ -850,7 +835,7 @@
             "simplified": "ka lalĝu šu uha babdu"
           },
           "translation": "My honey mouth became froth,?",
-          "explanation": "This line describes Enheduana's loss of eloquence, possibly indicating a profound spiritual or emotional crisis."
+          "explanation": "Enheduana loses her eloquence: a sign of deep crisis."
         },
         {
           "number": "73",
@@ -861,7 +846,7 @@
             "simplified": "niĝ ur sasaĝu saharta badagi"
           },
           "translation": "My ability to sweeten moods is turned to dust.",
-          "explanation": "Enheduana's poetic and emotional powers have deteriorated, turning to 'dust'—a metaphor for something worthless or lost."
+          "explanation": "Her power to sweeten moods — her art — has turned to dust: worthless, lost."
         }
       ]
     },
@@ -872,12 +857,12 @@
           "number": "74",
           "sumerian_text": "𒉆 𒈬 𒀭 𒂗𒍪 𒈗 𒀭 𒉌",
           "transliterations": {
-            "transliteration": "nam-ĝu10 dsuen lugal-an-ne2",
+            "transliteration": "nam-ĝu10 (d)suen lugal-an-ne2",
             "word_by_word": "fate-my Suen Lugal-Ane",
             "simplified": "namĝu Suen Lugal-Ane"
           },
           "translation": "My fate, Suen, this Lugal-Ane:?",
-          "explanation": "The meaning of this line is ambiguous and opens the stanza directed at Suen (Nanna), Enheduana's father. The connection between Lugal-Ane and Enheduana’s fate suggests he might bring about her death."
+          "explanation": "An ambiguous line that opens the stanza addressed to Suen (Nanna), the moon god Enheduana serves. Linking Lugal-Ane to her fate suggests he may bring about her death."
         },
         {
           "number": "75",
@@ -887,8 +872,8 @@
             "word_by_word": "An-to speak An loosen",
             "simplified": "Anra dumunab Ane hamadue"
           },
-          "translation": "Tell An about it! May An resolve it for me!",
-          "explanation": "This line plays on the aural link between 'say' and 'unknot,' emphasizing that one would lead to the other. Enheduana asks Suen to intercede on her behalf with An."
+          "translation": "tell An about it! May An resolve it for me!",
+          "explanation": "The line plays on the sound link between “to say” and “to unknot”: saying it will undo it. Enheduana asks Suen to plead her case before An."
         },
         {
           "number": "76",
@@ -899,7 +884,7 @@
             "simplified": "adalam Anra banaben Ane medue"
           },
           "translation": "Tell An about it now, he will resolve it for us.",
-          "explanation": "An holds supreme moral authority, and Enheduana emphasizes the urgency of resolving the situation."
+          "explanation": "An holds the highest authority, and Enheduana presses for the matter to be settled now."
         },
         {
           "number": "77",
@@ -910,7 +895,7 @@
             "simplified": "nam Lugal-Ane munuse babkare"
           },
           "translation": "The woman will tear off this fate, Lugal-Ane.?",
-          "explanation": "The 'woman' refers to Inana. Enheduana petitions Inana to remove the threat Lugal-Ane poses to her life, though interpretations vary."
+          "explanation": "“The woman” is Inana. Enheduana seems to ask her to cut away the threat Lugal-Ane poses to her life, though readings differ."
         },
         {
           "number": "78",
@@ -921,7 +906,7 @@
             "simplified": "kur amaru ĝiriniše ina"
           },
           "translation": "Mountains and floods lie at her feet.",
-          "explanation": "The imagery of mountains and floods at Inana’s feet highlights her overwhelming power."
+          "explanation": "Mountains and floods lie at Inana’s feet: nothing withstands her."
         },
         {
           "number": "79",
@@ -932,7 +917,7 @@
             "simplified": "munusbi ingamah iri mundabtukue"
           },
           "translation": "The woman is mighty, she makes cities tremble before her.",
-          "explanation": "Inana's might causes entire cities to tremble, reinforcing her divine power."
+          "explanation": "Whole cities tremble before Inana’s might."
         },
         {
           "number": "80",
@@ -943,7 +928,7 @@
             "simplified": "guba šagana hamasede"
           },
           "translation": "Stand by me! May her heart’s contents be reconciled with me.",
-          "explanation": "This line expresses a plea for Inana's favor and emotional reconciliation, possibly directed at Suen or An."
+          "explanation": "A plea for Inana’s goodwill and for her heart to soften towards Enheduana, perhaps addressed to Suen or An."
         }
       ]
     },
@@ -959,7 +944,7 @@
             "simplified": "Enheduanamen arazu gamurabdu"
           },
           "translation": "I am Enheduana. I will recite a prayer to you!",
-          "explanation": "As noted in l. 63, the word du11, 'speak,' must often be translated with different verbs in English, such as 'sing,' 'intonate,' or, as here, 'recite.' However one interprets the previous stanza, here Enheduana is clearly addressing Inana again."
+          "explanation": "As noted at line 63, du11, “to speak,” often needs different verbs in translation: “sing,” “intone” or, as here, “recite.” However one reads the previous stanza, here Enheduana is clearly speaking to Inana again."
         },
         {
           "number": "82",
@@ -970,29 +955,29 @@
             "simplified": "erĝa kaš dugagen"
           },
           "translation": "My tears, which are like sweet beer,",
-          "explanation": "For the description of tears as 'sweet,' and more generally for why expressions of grief were thought to please the gods, see the discussion of ritual laments."
+          "explanation": "On tears as “sweet,” and on why grief was thought to please the gods, see the discussion of ritual laments."
         },
         {
           "number": "83",
           "sumerian_text": "𒆬 𒀭 𒈹 𒊏 𒋗 𒂵 𒈬 𒉌 𒊑 𒁇 𒁲 𒍪 𒂵 𒈬 𒊏 𒀊 𒅗",
           "transliterations": {
-            "transliteration": "ku3 dinana-ra šu_ga-mu-ni-re-bar di-zu ga-mu-ra-ab-du11",
+            "transliteration": "ku3 (d)inana-ra šu_ga-mu-ni-re-bar di-zu ga-mu-ra-ab-du11",
             "word_by_word": "holy Inana-to release judgment-your speak",
             "simplified": "ku Inanara šu gamunirebar dizu gamurabdu"
           },
-          "translation": "I will let flow free for you, holy Inana. I will say to you: 'The decision is yours!'",
-          "explanation": "This line introduces a metaphor that will become crucial to the poem as a whole: Enheduana describes her own situation as an unresolved court case, which Nanna has not settled, and which Enheduana therefore asks Inana to decide in his stead."
+          "translation": "I will let flow free for you, holy Inana. I will say to you: “The decision is yours!”",
+          "explanation": "Here begins a metaphor that carries the whole poem: Enheduana describes her plight as an open court case that Nanna has not settled, so she asks Inana to rule in his place."
         },
         {
           "number": "84",
           "sumerian_text": "𒀭 𒀸 𒁽 𒌓 𒈾 𒀭 𒊨 𒅇 𒉈 𒂗",
           "transliterations": {
-            "transliteration": "ddil-im2-babbar na-an-kuš2-u3-de3-en",
+            "transliteration": "(d)dil-im2-babbar na-an-kuš2-u3-de3-en",
             "word_by_word": "Dilimbabbar not-trouble",
             "simplified": "Dilimbabbar nankušuden"
           },
           "translation": "I cannot make Dilimbabbar care.?",
-          "explanation": "Dilimbabbar is another name for Nanna; it can also be read as Ashimbabbar. The line is difficult to interpret, with various possible translations suggesting that Enheduana is either unable to make Nanna care about her situation or is telling Inana not to worry about him."
+          "explanation": "Dilimbabbar is another name for Nanna (it can also be read Ashimbabbar). A hard line: either Enheduana cannot make Nanna care about her plight, or she is telling Inana not to worry about him."
         },
         {
           "number": "85",
@@ -1003,7 +988,7 @@
             "simplified": "šuluh An kugake niĝ namani ikur"
           },
           "translation": "The rituals of holy An, all that belongs to him, have been disturbed,",
-          "explanation": "The šuluh are purification rituals meant to cleanse priests and objects. Here, Enheduana laments that these sacred rituals have been disrupted, likely by Lugal-Ane's actions."
+          "explanation": "The šuluh are purification rites for priests and sacred objects. Enheduana laments that they have been disrupted, most likely by Lugal-Ane."
         },
         {
           "number": "86",
@@ -1014,7 +999,7 @@
             "simplified": "Anda Eana habadankar"
           },
           "translation": "he has wrested the Eana from An:",
-          "explanation": "The Eana temple in Uruk, shared by An and Inana, has been taken by Lugal-Ane, an affront that directly affects both deities."
+          "explanation": "Lugal-Ane has seized the Eana, the temple in Uruk shared by An and Inana — an insult to both gods."
         },
         {
           "number": "87",
@@ -1025,7 +1010,7 @@
             "simplified": "diĝir lu gulata ni barabadate"
           },
           "translation": "the greatest of the gods he does not fear.",
-          "explanation": "Lugal-Ane does not fear even the mightiest of gods, showing his brazen disregard for divine authority."
+          "explanation": "Lugal-Ane fears not even the mightiest gods."
         },
         {
           "number": "88",
@@ -1036,18 +1021,18 @@
             "simplified": "ebi lalabi baramungi hilibi baramuntil"
           },
           "translation": "This temple, with whose charm he was not sated, whose delights he had not exhausted:",
-          "explanation": "The temple (literally 'house') is described as so enchanting that even its delights were not enough for Lugal-Ane."
+          "explanation": "The temple (literally “house”) was so enchanting — and still its delights were not enough for Lugal-Ane."
         },
         {
           "number": "89",
-          "sumerian_text": "𒊕 𒆗 𒀭 𒆠 𒀀 𒀭 𒈹 𒁉 𒈨 𒂗",
+          "sumerian_text": "𒂍 𒁉 𒅆𒌨 𒀀 𒄷 𒈬 𒌦 𒁲 𒉌 𒅔 𒆭",
           "transliterations": {
-            "transliteration": "saĝ-kal an ki-a dinana-bi-me-en",
-            "word_by_word": "foremost heaven earth-on Inana-their-are",
-            "simplified": "saĝkal an kia Inanabimen"
+            "transliteration": "e2-bi hul-a hu-mu-un-di-ni-in-ku4",
+            "word_by_word": "house-this evil-into made-enter",
+            "simplified": "ebi hula humundininku"
           },
           "translation": "this house he transformed into a house of evil.",
-          "explanation": "Lugal-Ane has turned what was once a sacred place into something malevolent, opposing An and Inana."
+          "explanation": "The verb includes a particle meaning “against him,” that is, to An’s detriment."
         },
         {
           "number": "90",
@@ -1058,7 +1043,7 @@
             "simplified": "tab mušinkurana ninimani humunte"
           },
           "translation": "As he became equal to me, envy followed him.?",
-          "explanation": "This line can be interpreted in various ways. It seems to suggest that Lugal-Ane's actions were motivated by envy, which continues to follow him even as he usurps Enheduana's role."
+          "explanation": "The line can be read in several ways. It seems to say that envy drove Lugal-Ane and kept dogging him even as he took Enheduana’s place."
         }
       ]
     },
@@ -1069,12 +1054,12 @@
           "number": "91",
           "sumerian_text": "𒀭 𒄢 𒍣 𒈬 𒇽 𒃶 𒅎 𒊬 𒊑 𒇽 𒃶 𒅎 𒈪 𒆪 𒁉",
           "transliterations": {
-            "transliteration": "dsun2 zi-ĝu10 lu2 he2-em-sar-re lu2 he2-em-mi-dab5-be2",
+            "transliteration": "(d)sun2 zi-ĝu10 lu2 he2-em-sar-re lu2 he2-em-mi-dab5-be2",
             "word_by_word": "aurochs righteous-my man chase man seize",
             "simplified": "sun ziĝulu hemsare lu hemidabe"
           },
           "translation": "My righteous Aurochs! May you chase this man, may you seize him!",
-          "explanation": "The use of the divine determinative (the superscript 'd' before the first word) makes clear that 'sun2' is here used as an epithet of the goddess: '(Divine) Aurochs.'"
+          "explanation": "The divine determinative (the superscript d before the first word) shows that sun2 is an epithet of the goddess here: “(divine) Aurochs.”"
         },
         {
           "number": "92",
@@ -1085,18 +1070,18 @@
             "simplified": "ki zišaĝalaka ĝe anamen"
           },
           "translation": "In this life-giving land—what am I?",
-          "explanation": "In her desperate situation, Enheduana asks where there is a place for her in the land of living—and if so, what that place is."
+          "explanation": "In her despair, Enheduana asks whether there is any place left for her in the land of the living — and if so, what it is."
         },
         {
           "number": "93",
           "sumerian_text": "𒆠 𒁄 𒅆𒌨 𒈪𒉭 𒀭 𒋀𒆠 𒍝 𒆤 𒌍 𒀭 𒉌 𒄩 𒁀 𒀊 𒋧 𒈬",
           "transliterations": {
-            "transliteration": "ki-bal hul-gig dnanna-za-ke4-eš an-ne2 ha-ba-ab-šum2-mu",
+            "transliteration": "ki-bal hul-gig (d)nanna-za-ke4-eš an-ne2 ha-ba-ab-šum2-mu",
             "word_by_word": "rebel_land hateful Nanna-your-of-like An give",
             "simplified": "kibal hulgig Nannazakeš Ane hababšumu"
           },
           "translation": "Like a rebel land hated by your Nanna: may An deliver it.",
-          "explanation": "The word translated as 'deliver,' 'šum2,' here refers to passing something over to others. In this context, it would mean that An delivers it to destruction, giving it over so that it is no longer under divine protection."
+          "explanation": "Šum2, “deliver,” means handing something over to others. An is to give the city over to destruction, taking away divine protection."
         },
         {
           "number": "94",
@@ -1107,18 +1092,18 @@
             "simplified": "iribi Ane habarasile"
           },
           "translation": "This city—may An tear it to pieces,",
-          "explanation": "Note the balance of the half-lines, which have five syllables each and a symmetrical sequence of vowels: i-i-i-a-e / a-a-a-i-e."
+          "explanation": "The half-lines balance: five syllables each, with mirrored vowels, i-i-i-a-e / a-a-a-i-e."
         },
         {
           "number": "95",
           "sumerian_text": "𒀭 𒂗 𒆤 𒇷 𒉆 𒄩 𒁀 𒁕 𒀭 𒋻 𒉈",
           "transliterations": {
-            "transliteration": "den-lil2-le nam_ha-ba-da-an-ku5-de3",
+            "transliteration": "(d)en-lil2-le nam_ha-ba-da-an-ku5-de3",
             "word_by_word": "Enlil curse",
             "simplified": "Enlile nam habadankude"
           },
           "translation": "may Enlil curse it.",
-          "explanation": "As in l. 18–19, Enlil appears alongside An, as the two main gods of the pantheon."
+          "explanation": "As in lines 18–19, Enlil appears alongside An: the two chief gods of the pantheon."
         },
         {
           "number": "96",
@@ -1129,7 +1114,7 @@
             "simplified": "dumu er padabi amani nansede"
           },
           "translation": "Its crying children—may their mother not comfort them.",
-          "explanation": "The expression 'er2 pad3' may refer, not exactly to crying, but to the welling up of tears in one’s eyes."
+          "explanation": "Er2 pad3 may mean not crying as such, but tears welling up in the eyes."
         },
         {
           "number": "97",
@@ -1140,18 +1125,18 @@
             "simplified": "nin anir? ki ĝara"
           },
           "translation": "Lady! When their grief has been set up,",
-          "explanation": "That is, when the city establishes the rituals of lamentation, in response to the destruction wrought upon by the gods."
+          "explanation": "That is, when the city sets up the rites of lament in answer to the destruction the gods have brought on it."
         },
         {
           "number": "98",
           "sumerian_text": "𒄑 𒈣 𒀀 𒉪 𒊏 𒍪 𒆠 𒉽 𒊏 𒃶 𒉈 𒅁 𒋺",
           "transliterations": {
-            "transliteration": "ĝišma2 A-NIR-ra-zu ki kur2-ra he2-bi2-ib-taka4",
+            "transliteration": "(ĝiš)ma2 A-NIR-ra-zu ki kur2-ra he2-bi2-ib-taka4",
             "word_by_word": "boat sigh-of-your place other-in abandon",
             "simplified": "ma anirazu? ki kura hebibtaka"
           },
           "translation": "your boat of grief should be left in a foreign land.",
-          "explanation": "This couplet explicates the logic of ritual laments: when humans acknowledged the power of the gods through ostentatious grieving, the gods were expected to turn their destruction elsewhere."
+          "explanation": "This couplet spells out the logic of ritual laments: when people showed loud grief and so acknowledged the gods’ power, the gods were expected to turn their destruction elsewhere."
         },
         {
           "number": "99",
@@ -1162,18 +1147,18 @@
             "simplified": "šir kuĝakeš iugeden"
           },
           "translation": "Will I die because of my holy song?",
-          "explanation": "It is unclear what precisely this line refers to, but it might mean that Enheduana fears that she will be put to death because of her previous service as high priestess."
+          "explanation": "It is unclear what exactly the line refers to. Perhaps Enheduana fears she will be put to death for her service as high priestess."
         },
         {
           "number": "100",
           "sumerian_text": "𒂷 𒂊 𒀭 𒋀𒆠 𒈬 𒇷 𒈬 𒁀 𒊏 𒀭 𒋻",
           "transliterations": {
-            "transliteration": "ĝa2-ednanna-ĝu10 en3-ĝu10_ba-ra-an-tar",
+            "transliteration": "ĝa2-e (d)nanna-ĝu10 en3-ĝu10_ba-ra-an-tar",
             "word_by_word": "I Nanna-my not-examine",
             "simplified": "ĝae Nannaĝu enĝu barantar"
           },
           "translation": "Me! My Nanna has not enquired about me.",
-          "explanation": "In other words, Nanna has not shown interest in her case. Instead of 'has not enquired,' one manuscript writes 'has not made a decision.'"
+          "explanation": "Nanna has shown no interest in her case. Instead of “has not enquired,” one manuscript has “has not made a decision.”"
         },
         {
           "number": "101",
@@ -1184,18 +1169,18 @@
             "simplified": "ki lula hebgulgulen"
           },
           "translation": "This false land has completely destroyed me.",
-          "explanation": "The word translated here as 'false,' lul, can also mean 'criminal' or 'renegade.' The expression recalls the earlier phrase ki zi-ša3-ĝal2-la, 'life-giving land.'"
+          "explanation": "Lul, “false,” can also mean “criminal” or “renegade.” The phrase answers the earlier ki zi-ša3-ĝal2-la, “life-giving land.”"
         },
         {
           "number": "102",
           "sumerian_text": "𒀭 𒀸 𒁽 𒌓 𒂊 𒁲 𒈬 𒁀 𒊏 𒉈 𒅔 𒅗",
           "transliterations": {
-            "transliteration": "ddil-im2-babbar-e di-ĝu10 ba-ra-bi2-in-du11",
+            "transliteration": "(d)dil-im2-babbar-e di-ĝu10 ba-ra-bi2-in-du11",
             "word_by_word": "Dilimbabbar verdict-my not-speak",
             "simplified": "Dilimbabbare diĝu barabindu"
           },
           "translation": "Dilimbabbar has not pronounced my verdict.",
-          "explanation": "For the name Dilimbabbar, see l. 84 above."
+          "explanation": "On the name Dilimbabbar, see line 84."
         },
         {
           "number": "103",
@@ -1206,7 +1191,7 @@
             "simplified": "bindu nammu libindu nammu"
           },
           "translation": "If he pronounced it—what then? If he did not pronounce it—what then?",
-          "explanation": "Dilimbabbar’s verdict in the figurative court case no longer matters to Enheduana, either because it is too late (she is already on the verge of death), or because she has turned for support to Inana instead."
+          "explanation": "Dilimbabbar’s verdict in this figurative trial no longer matters to Enheduana: either it is too late — she is already close to death — or she has turned to Inana instead."
         },
         {
           "number": "104",
@@ -1217,29 +1202,29 @@
             "simplified": "uma gubguba eta barane"
           },
           "translation": "Standing victorious, he stepped out of the temple.",
-          "explanation": "The implicit subject of the line must again be Lugal-Ane. The word translated here as 'victorious' means more precisely 'having achieved one’s desires.'"
+          "explanation": "The unnamed subject must again be Lugal-Ane. “Victorious” means more precisely “having got what he wanted.”"
         },
         {
           "number": "105",
           "sumerian_text": "𒋆 𒄷 𒁶 𒀊 𒋫 𒁀 𒊏 𒀭 𒊑 𒂊 𒍣 𒈬 𒅎 𒈪 𒅥",
           "transliterations": {
-            "transliteration": "simmušen-gen7 ab-ta ba-ra-an-dal-e zi-ĝu10 im-mi-ku2",
+            "transliteration": "sim(mušen)-gen7 ab-ta ba-ra-an-dal-e zi-ĝu10 im-mi-ku2",
             "word_by_word": "swallow-like window-from make_fly life-my eat",
             "simplified": "simgen abta barandalen ziĝu immiku"
           },
           "translation": "Like a swallow, he made me fly through the window—my life has been devoured.",
-          "explanation": "Other manuscripts have instead 'he has devoured my life.'"
+          "explanation": "Other manuscripts have “he has devoured my life.”"
         },
         {
           "number": "106",
           "sumerian_text": "𒄑 𒄉 𒆳 𒊏 𒆤 𒉈 𒅔 𒂄 𒂊 𒂗",
           "transliterations": {
-            "transliteration": "ĝiškiši16 kur-ra-ke4 bi2-in-du24-e-en",
+            "transliteration": "(ĝiš)kiši16 kur-ra-ke4 bi2-in-du24-e-en",
             "word_by_word": "thorn land-of-to decree",
             "simplified": "kiši kurake binduen"
           },
           "translation": "Have you dispatched me to the thorns of foreign lands?",
-          "explanation": "Again, Attinger observes that the traditional reading of this line—'He has made me walk through the thorns of foreign lands'—is rendered improbable by the way the word is written. Instead, the line seems to be a question addressed to Inana."
+          "explanation": "Attinger points out that the traditional reading — “he made me walk through the thorns of foreign lands” — is unlikely given how the word is spelled. The line seems rather to be a question to Inana."
         },
         {
           "number": "107",
@@ -1250,7 +1235,7 @@
             "simplified": "aga zi namena mudankar"
           },
           "translation": "He wrested the righteous crown of the high priestess from me,",
-          "explanation": "The phrase 'aga zi nam-en-na,' 'righteous crown of en-ship,' refers back to l. 4, where the same three words appear together. One manuscript has 'garment' instead of 'crown.'"
+          "explanation": "Aga zi nam-en-na, “righteous crown of en-ship,” looks back to line 4, where the same three words stand together. One manuscript has “garment” instead of “crown.”"
         },
         {
           "number": "108",
@@ -1261,7 +1246,7 @@
             "simplified": "ĝiri badara manšum arabdu mandu"
           },
           "translation": "he gave me a knife and dagger. “They suit you,” he said.",
-          "explanation": "Lugal-Ane’s taunting action can be interpreted in different ways. The suggestion may be that Enheduana should commit suicide, or that she will have to defend herself while in exile."
+          "explanation": "Lugal-Ane’s taunt can be read in different ways: perhaps Enheduana should take her own life, or she will have to defend herself in exile."
         }
       ]
     },
@@ -1277,7 +1262,7 @@
             "simplified": "nin kalkala Ane kiaĝ"
           },
           "translation": "Precious lady, beloved by An!",
-          "explanation": "Once again, the word nin serves to mark the beginning of a new section. This fifth and penultimate section is framed by the three-fold repetition of the phrase 'lady, beloved by An.'"
+          "explanation": "Once more nin marks a new section. This fifth, penultimate section is framed by the phrase “lady, beloved by An,” repeated three times."
         },
         {
           "number": "110",
@@ -1288,18 +1273,18 @@
             "simplified": "ša kuzu maham kibi hamagigi"
           },
           "translation": "Your holy heart is mighty—may it return to me!",
-          "explanation": "In the Sumerian idiom, the heart 'returning to its place' means a restoration of affection."
+          "explanation": "In Sumerian idiom, a heart “returning to its place” means affection restored."
         },
         {
           "number": "111",
           "sumerian_text": "𒊩𒍑𒁮 𒆠 𒉘 𒀭 𒃲𒁔 𒀭 𒈾 𒅗",
           "transliterations": {
-            "transliteration": "nitlam ki-aĝ2 dušumgal-an-na-ka",
+            "transliteration": "nitlam ki-aĝ2 (d)ušumgal-an-na-ka",
             "word_by_word": "spouse beloved Ushumgal-An-of",
             "simplified": "nitlam kiaĝ Ušumgal-Anaka"
           },
           "translation": "Beloved wife of Ushumgal-An,",
-          "explanation": "Ušumgal-An—literally 'the basilisk of heaven'—is an epithet of Inana’s lover, Dumuzi."
+          "explanation": "Ušumgal-An, literally “basilisk of heaven,” is an epithet of Inana’s lover, Dumuzi."
         },
         {
           "number": "112",
@@ -1309,19 +1294,19 @@
             "word_by_word": "horizon zenith lady great-of-are",
             "simplified": "anur anpa nin galbimen"
           },
-          "translation": "You are the greatest lady from horizon to zenith.",
-          "explanation": "The words translated as 'horizon' and 'zenith' literally mean 'heaven-foundation,' an-ur2, and 'heaven-top,' an-pa."
+          "translation": "you are the greatest lady from horizon to zenith.",
+          "explanation": "“Horizon” and “zenith” are literally an-ur2, “heaven’s foundation,” and an-pa, “heaven’s top.”"
         },
         {
           "number": "113",
           "sumerian_text": "𒀭 𒀀 𒉣 𒈾 𒆤 𒉈 𒄘 𒄑 𒈠 𒊏 𒀭 𒃻 𒊑 𒌍",
           "transliterations": {
-            "transliteration": "da-nun-na-ke4-ne gu2-ĝiš_ma-ra-an-ĝar-re-eš",
+            "transliteration": "(d)a-nun-na-ke4-ne gu2-ĝiš_ma-ra-an-ĝar-re-eš",
             "word_by_word": "Anuna submit",
             "simplified": "Anunakene guĝiš maranĝareš"
           },
           "translation": "The Anuna have submitted to you.",
-          "explanation": "This is the first of three lines in quick succession to begin with the name of the 'Anuna,' marking Inana’s superiority over the other gods of the pantheon."
+          "explanation": "The first of three lines in quick succession that begin with the Anuna: Inana stands above all the other gods."
         },
         {
           "number": "114",
@@ -1332,29 +1317,29 @@
             "simplified": "ududata nin bandamen"
           },
           "translation": "From birth, you were a minor lady,",
-          "explanation": "Intriguingly, the line implies that Inana was not always held to be a major figure in the pantheon—perhaps to explain why the goddess needs to be exalted."
+          "explanation": "Strikingly, the line admits that Inana was not always a major goddess — which may be why she needs exalting."
         },
         {
           "number": "115",
           "sumerian_text": "𒀭 𒀀 𒉣 𒈾 𒀭 𒃲 𒃲 𒂊 𒉈 𒀀 𒁶 𒁀 𒂊 𒉈 𒋛𒀀 𒂵",
           "transliterations": {
-            "transliteration": "da-nun-na diĝir gal-gal-e-ne a-gen7 ba-e-ne-diri-ga",
+            "transliteration": "(d)a-nun-na diĝir gal-gal-e-ne a-gen7 ba-e-ne-diri-ga",
             "word_by_word": "Anuna gods great how exceed-that",
             "simplified": "Anuna diĝir galgalener agen baenediriga"
           },
-          "translation": "But now—how you surpass the great Anuna gods!",
-          "explanation": "The Sumerian language is very sparing with conjunctions like 'and' or 'but,' so the words 'but now' are not there in the original, though the sentiment is clearly the same."
+          "translation": "but now—how you surpass the great Anuna gods!",
+          "explanation": "Sumerian rarely uses words like “and” or “but,” so “but now” is not in the original, though the sense clearly is."
         },
         {
           "number": "116",
           "sumerian_text": "𒀭 𒀀 𒉣 𒈾 𒀝 𒉈 𒅻 𒅻 𒁉 𒋫 𒆠 𒋢 𒌒 𒈠 𒊏 𒀝 𒉈",
           "transliterations": {
-            "transliteration": "da-nun-na-ke3-ne nundum-nundum-bi-ta ki su-ub_ma-ra-AK-ne",
+            "transliteration": "(d)a-nun-na-ke3-ne nundum-nundum-bi-ta ki su-ub_ma-ra-AK-ne",
             "word_by_word": "Anuna lips-their-with place kiss",
             "simplified": "Anunakene nundum-nundumbita ki sub marakne"
           },
           "translation": "The Anuna kiss the ground for you.",
-          "explanation": "Literally, 'rub the place with their lips.'"
+          "explanation": "Literally, “they rub the ground with their lips.”"
         },
         {
           "number": "117",
@@ -1365,40 +1350,40 @@
             "simplified": "di niĝa numuntil di kur diĝugen igiĝa munnini"
           },
           "translation": "The trial against me is not over. A hostile verdict surrounds me, as if it were my verdict.",
-          "explanation": "As noted under l. 83, Enheduana interprets the ambiguity of her situation (exiled, but still alive) as an open court case: she feels a negative verdict looming toward her, but insists that the matter is not yet fully resolved, giving Inana time to intervene."
+          "explanation": "As at line 83, Enheduana treats her uncertain state — exiled but alive — as an open court case. She feels a hostile verdict closing in, but insists the case is not closed, which leaves Inana time to step in."
         },
         {
           "number": "118",
           "sumerian_text": "𒄑 𒈿 𒄀 𒆸 𒈾 𒋗 𒉡 𒌝 𒈪 𒇲",
           "transliterations": {
-            "transliteration": "ĝišna2 gi-rin-na šu_nu-um-mi-la2",
+            "transliteration": "(ĝiš)na2 gi-rin-na šu_nu-um-mi-la2",
             "word_by_word": "bed resplendent? not-defile",
             "simplified": "na girina šu numila"
           },
           "translation": "I have not defiled? the flourishing? bed,",
-          "explanation": "It is unclear what this line refers to, in part because the expressions gi-rin-na, here translated 'flourishing,' and šu_la2, here translated 'defile,' are unclear."
+          "explanation": "It is unclear what the line refers to, partly because gi-rin-na, “flourishing,” and šu_la2, “defile,” are themselves unclear."
         },
         {
           "number": "119",
           "sumerian_text": "𒅗 𒅗 𒂵 𒀭 𒊩𒌆 𒃲 𒇽 𒊏 𒉡 𒈬 𒈾 𒁔",
           "transliterations": {
-            "transliteration": "inim du11-ga dnin-gal lu2-ra nu-mu-na-bur2",
+            "transliteration": "inim du11-ga (d)nin-gal lu2-ra nu-mu-na-bur2",
             "word_by_word": "word spoken Ningal anyone-to not-reveal",
             "simplified": "inim duga Ningal lura numunabur"
           },
           "translation": "I have not revealed Ningal’s speech to anyone,",
-          "explanation": "Again, the meaning of this line is unclear. As high priestess of Nanna, Enheduana would have had a special connection to Ningal."
+          "explanation": "Again the meaning is unclear. As high priestess of Nanna, Enheduana would have been close to his wife, Ningal."
         },
         {
           "number": "120",
           "sumerian_text": "𒂗 𒌓𒌓 𒂵 𒀭 𒋀𒆠 𒈨 𒂗",
           "transliterations": {
-            "transliteration": "en dadag-ga dnanna-me-en",
+            "transliteration": "en dadag-ga (d)nanna-me-en",
             "word_by_word": "high_priestess shining Nanna-am",
             "simplified": "en dadaga Nannamen"
           },
           "translation": "I am the shining high priestess of Nanna.",
-          "explanation": "Though the previous two lines are unclear, it is possible to see them as averring that Enheduana has not betrayed her profession, meaning that she is still Nanna’s legitimate priestess, even as she has been cast into exile."
+          "explanation": "The two previous lines are obscure, but together they may say that Enheduana has not betrayed her office: she is still Nanna’s rightful priestess, even in exile."
         },
         {
           "number": "121",
@@ -1409,7 +1394,7 @@
             "simplified": "nin kiaĝ Anaĝu šazu hamasede"
           },
           "translation": "My lady, beloved by An, may your heart be reconciled with me!",
-          "explanation": "The phrase 'My lady, beloved by An,' introduces a new section: a final paean to Inana’s greatness."
+          "explanation": "“My lady, beloved by An” opens a new section: a last song in praise of Inana’s greatness."
         }
       ]
     },
@@ -1420,12 +1405,12 @@
           "number": "122",
           "sumerian_text": "𒃶 𒍪 𒃶 𒍪 𒀀𒀭 𒀭 𒋀𒆠 𒇷 𒉈 𒅔 𒅗 𒂵 𒍝 𒀀 𒄰 𒉈 𒅔 𒅗 𒂵",
           "transliterations": {
-            "transliteration": "he2-zu he2-zu-am3 dnanna li-bi2-in-du11-ga za-a-kam bi2-in-du11-ga",
+            "transliteration": "he2-zu he2-zu-am3 (d)nanna li-bi2-in-du11-ga za-a-kam bi2-in-du11-ga",
             "word_by_word": "know know Nanna not-speak yours speak",
             "simplified": "hezu hezuam Nanna libinduga zakam binduga"
           },
-          "translation": "May it be known, may it be known! Nanna has not spoken, so he has said: 'It is yours.'",
-          "explanation": "The line returns to the theme of the open court case, for which see l. 83 and 117: because Enheduana’s situation is ambiguous, Nanna must not have decided her case one way or the other, effectively leaving the matter to Inana."
+          "translation": "May it be known, may it be known! Nanna has not spoken, so he has said: “It is yours.”",
+          "explanation": "Back to the open court case (see lines 83 and 117): since Enheduana’s fate is still undecided, Nanna has evidently not ruled either way, and so has left the matter to Inana."
         },
         {
           "number": "123",
@@ -1436,7 +1421,7 @@
             "simplified": "angen mahaza hezuam"
           },
           "translation": "That you are as mighty as heaven—may it be known.",
-          "explanation": "The following section enumerates Inana’s majestic traits, with each line ending in 'he2-zu-am3,' meaning 'may it be known.'"
+          "explanation": "The next lines list Inana’s majestic traits, each ending with he2-zu-am3, “may it be known.”"
         },
         {
           "number": "124",
@@ -1447,7 +1432,7 @@
             "simplified": "kigen daĝalaza hezuam"
           },
           "translation": "That you are as wide as the earth—may it be known.",
-          "explanation": "It is a traditional trope in cuneiform literature to describe the gods as being as large as the earth and the heavens."
+          "explanation": "Describing gods as vast as heaven and earth is a traditional figure in cuneiform literature."
         },
         {
           "number": "125",
@@ -1458,7 +1443,7 @@
             "simplified": "kibal gulguluza hezuam"
           },
           "translation": "That you destroy the rebel land—may it be known.",
-          "explanation": "From this line onward, the ancient manuscripts order the lines differently. This line emphasizes Inana’s power over rebellious lands."
+          "explanation": "From here on, the ancient manuscripts give the lines in different orders."
         },
         {
           "number": "125a",
@@ -1469,7 +1454,7 @@
             "simplified": "kura gu deza hezuam"
           },
           "translation": "That you roar against the enemy land—may it be known.",
-          "explanation": "This line further emphasizes Inana’s power, describing her roar against enemy lands."
+          "explanation": "This line is found only in some manuscripts, hence its number."
         },
         {
           "number": "126",
@@ -1480,7 +1465,7 @@
             "simplified": "saĝ ĝiš raraza hezuam"
           },
           "translation": "That you smash heads—may it be known.",
-          "explanation": "The phrase 'saĝ ĝiš ra' is used to describe killing or smashing heads."
+          "explanation": "Saĝ ĝiš ra, literally “to strike the head with a stick,” means to kill."
         },
         {
           "number": "127",
@@ -1491,7 +1476,7 @@
             "simplified": "urgen ad guza hezuam"
           },
           "translation": "That you devour corpses like a lion—may it be known.",
-          "explanation": "The line likens Inana to a lion devouring corpses, emphasizing her fearsome nature."
+          "explanation": "Inana’s animal is the lion, and here she is a lion feeding on the dead of the battlefield."
         },
         {
           "number": "128",
@@ -1502,7 +1487,7 @@
             "simplified": "igi hušaza hezuam"
           },
           "translation": "That your eyes are furious—may it be known.",
-          "explanation": "In this context, 'eyes' likely refer to Inana's gaze, full of fury."
+          "explanation": "The eyes are Inana’s furious gaze."
         },
         {
           "number": "129",
@@ -1513,7 +1498,7 @@
             "simplified": "igi hušbi ililiza hezuam"
           },
           "translation": "That you lift these furious eyes—may it be known.",
-          "explanation": "The line builds on the previous one, intensifying the imagery of Inana’s gaze."
+          "explanation": "The image grows: now she lifts those furious eyes."
         },
         {
           "number": "130",
@@ -1524,7 +1509,7 @@
             "simplified": "igi gungunaza hezuam"
           },
           "translation": "That your eyes are iridescent—may it be known.",
-          "explanation": "The word 'gun3-gun3,' often applied to eyes, means 'shining, multi-colored, dappled, beautiful.'"
+          "explanation": "Gun3-gun3, often said of eyes, means “shining, many-coloured, dappled, beautiful.”"
         },
         {
           "number": "131",
@@ -1535,7 +1520,7 @@
             "simplified": "uruna nušegaza hezuam"
           },
           "translation": "That you are obstinate and defiant—may it be known.",
-          "explanation": "The word 'nu-še-ga,' here translated as 'defiant,' literally means, 'one who does not obey.'"
+          "explanation": "Nu-še-ga, “defiant,” literally means “one who does not obey.”"
         },
         {
           "number": "132",
@@ -1546,18 +1531,33 @@
             "simplified": "uma gubgubuza hezuam"
           },
           "translation": "That you stand triumphant—may it be known.",
-          "explanation": "Note the parallel to l. 104, where Lugal-Ane was said to stand triumphant, using the same expression."
+          "explanation": "The same expression was used of Lugal-Ane in line 104: there he stood triumphant, now Inana does."
         },
         {
           "number": "133",
           "sumerian_text": "𒀭 𒋀𒆠 𒇷 𒉈 𒅔 𒅗 𒂵 𒍝 𒀀 𒄰 𒉈 𒅔 𒁺 𒌋 𒁹 𒂵",
           "transliterations": {
-            "transliteration": "dnanna li-bi2-in-du11-ga za-a-kam bi2-in-du11-ga",
+            "transliteration": "(d)nanna li-bi2-in-du11-ga za-a-kam bi2-in-du11-ga",
             "word_by_word": "Nanna not-speak yours speak",
             "simplified": "Nanna libinduga zakam binduga"
           },
-          "translation": "Nanna has not spoken, so he has said: 'It is yours.'",
-          "explanation": "The line repeats the second part of l. 122."
+          "morpheme_to_symbol_indices": [
+            [0, 1],
+            [2],
+            [3],
+            [4],
+            [5],
+            [6],
+            [7],
+            [8],
+            [9],
+            [10],
+            [11],
+            [12, 13, 14],
+            [15]
+          ],
+          "translation": "Nanna has not spoken, so he has said: “It is yours.”",
+          "explanation": "Repeats the second half of line 122."
         },
         {
           "number": "134",
@@ -1568,7 +1568,7 @@
             "simplified": "ninĝu ibgulen imahen"
           },
           "translation": "My lady, this has made you great, this has made you mighty.",
-          "explanation": "By letting Inana decide the case for him, Nanna has allowed Inana to become a ruler among gods, paving the way for her exalted position in the pantheon."
+          "explanation": "By leaving the case to Inana, Nanna has let her rule among the gods — the root of her exaltation."
         },
         {
           "number": "135",
@@ -1579,7 +1579,7 @@
             "simplified": "nin kiaĝ Anaĝu mirmirza gamdu"
           },
           "translation": "My lady, beloved by An—I will sing of your wrath.",
-          "explanation": "This is the third and final repetition of the phrase, 'My lady, beloved by An,' marking the beginning of the climactic section of the poem."
+          "explanation": "The third and last “My lady, beloved by An”: the poem’s climax begins."
         },
         {
           "number": "136",
@@ -1590,7 +1590,7 @@
             "simplified": "nemur mudub šuluh si binsa"
           },
           "translation": "I have piled up the coals, I have performed the ritual.",
-          "explanation": "The term šuluh refers to purification rituals, performed without fault."
+          "explanation": "The ritual is done without fault: the coals are heaped, the rite performed."
         },
         {
           "number": "137",
@@ -1601,18 +1601,18 @@
             "simplified": "ešdamku maranĝal šazu namasede"
           },
           "translation": "The Holy Inn is ready for you. Will your heart not be reconciled with me?",
-          "explanation": "The Holy Inn refers to one of Inana’s cult centers, symbolizing readiness for her."
+          "explanation": "The “Holy Inn” is one of Inana’s shrines, and it stands ready for her."
         },
         {
           "number": "138",
-          "sumerian_text": "𒅎 𒈠 𒋛 𒅎 𒈠 𒋛𒀀 𒂵 𒋫 𒊩𒌆 𒌦 𒃲 𒈠 𒊏 𒌅",
+          "sumerian_text": "𒅎 𒈠 𒋛 𒅎 𒈠 𒋛𒀀 𒂵 𒋫 𒊩𒌆 𒌦 𒃲 𒈠 𒊏 𒌅 𒌓",
           "transliterations": {
             "transliteration": "im-ma-si im-ma-diri-ga-ta nin UN-gal ma-ra-du2-ud",
             "word_by_word": "fill exceed-that-after lady queen? give_birth",
             "simplified": "imasi imadirigata nin ungal maradu"
           },
           "translation": "As my heart was filled, overfilled—lady, queen—I gave birth to it for you.",
-          "explanation": "The narrator describes the production of the poem, with 'give birth' metaphorically referring to authorship."
+          "explanation": "The narrator describes making the poem: “giving birth” stands for authorship."
         }
       ]
     },
@@ -1628,7 +1628,7 @@
             "simplified": "niĝ ĝiuna marandugam"
           },
           "translation": "That which I sang to you at nighttime,",
-          "explanation": "The mention of the 'ĝi6-u3-na,' or 'dead of night,' alludes back to earlier parts of the hymn. The connection suggests a contrast between Enheduana, who speaks eloquently to Inana, and the rebel woman who cannot."
+          "explanation": "Night, ĝi6-u3-na, looks back to line 56, where the rebel woman no longer speaks with her husband at night: Enheduana speaks to Inana at night, the rebel woman falls silent."
         },
         {
           "number": "140",
@@ -1639,7 +1639,7 @@
             "simplified": "gala anbarka šu humurabgigi"
           },
           "translation": "may a gala repeat to you at midday.",
-          "explanation": "The gala is a type of priest, and here it suggests that the hymn or lamentation should be repeated at another time of day, emphasizing its importance."
+          "explanation": "The gala was a priest who sang laments. The song sung at night is to be sung again at noon."
         },
         {
           "number": "141",
@@ -1650,7 +1650,7 @@
             "simplified": "dam dabazakeš dumu dabazakeš"
           },
           "translation": "Because of your captive spouse, because of your captive child,",
-          "explanation": "The identities of the 'captive spouse' and 'captive child' are unclear. The line may be an allusion to ritual lamentations, adding a layer of complexity to the poem."
+          "explanation": "Who the “captive spouse” and “captive child” are is unclear; the line may allude to ritual laments."
         },
         {
           "number": "142",
@@ -1661,7 +1661,7 @@
             "simplified": "ibazu ibgul šazu nutenten"
           },
           "translation": "your anger grows, your heart is not soothed.",
-          "explanation": "This line suggests that Inana’s anger is still strong, and her heart remains uncalmed. The tight construction of the line emphasizes the intensity of the emotion."
+          "explanation": "Inana’s anger is still strong, her heart not yet soothed. The tight build of the line keeps the tension high."
         },
         {
           "number": "143",
@@ -1672,7 +1672,7 @@
             "simplified": "nin gutuku nirĝal guenake"
           },
           "translation": "The powerful lady, who is respected in the assembly,",
-          "explanation": "This line introduces the epilogue of the poem. The repeated sounds in each half-line reinforce the strength and authority of the lady (Inana)."
+          "explanation": "The epilogue begins. Sounds repeat within each half-line, giving weight to the powerful lady, Inana."
         }
       ]
     },
@@ -1688,18 +1688,18 @@
             "simplified": "sizkurana šu banšinti"
           },
           "translation": "received her prayer.",
-          "explanation": "Enheduana refers to herself in the third person, suggesting that the narrator is now the gala who repeated Enheduana’s hymn on the day after its composition. This grammatical shift marks a transformation from character to composer."
+          "explanation": "Enheduana now appears in the third person, as if the narrator were the gala who sang her hymn again the next day. The heroine of the poem becomes its author."
         },
         {
           "number": "145",
           "sumerian_text": "𒊮 𒆬 𒀭 𒈹 𒆠 𒁉 𒁀 𒀭 𒈾 𒀊 𒄄",
           "transliterations": {
-            "transliteration": "ša3 ku3 dinana ki-bi_ba-an-na-ab-gi4",
+            "transliteration": "ša3 ku3 (d)inana ki-bi_ba-an-na-ab-gi4",
             "word_by_word": "heart holy Inana-of return",
             "simplified": "ša ku Inana kibi banabgi"
           },
           "translation": "Inana’s holy heart returned to her.",
-          "explanation": "The idiomatic expression of the heart returning to its place signals a restoration of affection, indicating that Inana is pleased with Enheduana's prayer."
+          "explanation": "The heart returning to its place means affection restored (see line 110): Inana has accepted the prayer."
         },
         {
           "number": "146",
@@ -1710,7 +1710,7 @@
             "simplified": "u banadu lala bansusu hili maz bandudu"
           },
           "translation": "The light pleased her: she was spreading charm, she was exuding passionate delight.",
-          "explanation": "This line contrasts the light here with the burning light mentioned earlier in the hymn, signaling a positive resolution of the crisis."
+          "explanation": "This light is the opposite of the light that burned Enheduana in line 70: the crisis is over."
         },
         {
           "number": "147",
@@ -1721,29 +1721,29 @@
             "simplified": "iti eagen lala bangur"
           },
           "translation": "Like the moonlight shining forth, she was laden with charm.",
-          "explanation": "The reference to moonlight mirrors the beginning of the poem, creating a thematic closure."
+          "explanation": "Moonlight is Nanna’s light, and the poem ends where it began, with light (line 1)."
         },
         {
           "number": "148",
           "sumerian_text": "𒀭 𒋀𒆠 𒅆𒂍 𒍣 𒉈 𒌍 𒈬 𒌦 𒌓𒁺",
           "transliterations": {
-            "transliteration": "dnanna u6 zi-de3-eš mu-un-e3",
+            "transliteration": "(d)nanna u6 zi-de3-eš mu-un-e3",
             "word_by_word": "Nanna admiration properly come_forth",
             "simplified": "Nanna u zideš mune"
           },
           "translation": "Nanna rightly expressed his admiration for her,",
-          "explanation": "Nanna's admiration reflects his approval of Inana, reinforcing the positive outcome of the prayer."
+          "explanation": "Nanna now praises Inana: the prayer has worked."
         },
         {
           "number": "149",
           "sumerian_text": "𒂼 𒉌 𒀭 𒊩𒌆 𒃲 𒆷 𒊏 𒆃 𒈬 𒈾 𒀭 𒊮 𒀸",
           "transliterations": {
-            "transliteration": "ama-ni dnin-gal-la-ra šudu3_mu-na-an-ša3-aš",
+            "transliteration": "ama-ni (d)nin-gal-la-ra šudu3_mu-na-an-ša3-aš",
             "word_by_word": "mother-her Ningal-to greet?",
             "simplified": "amani Ningalara šudu munanšaš"
           },
           "translation": "she blessed her mother Ningal,",
-          "explanation": "In some manuscripts, Ningal blesses Inana instead, reflecting a positive resolution in their relationship."
+          "explanation": "In some manuscripts it is Ningal who blesses Inana."
         },
         {
           "number": "150",
@@ -1754,7 +1754,7 @@
             "simplified": "ĝiškanake silima munabe"
           },
           "translation": "the doorframe said to her: “Welcome!”",
-          "explanation": "The doorframe's greeting symbolizes the end of the hymn, marking the transition from ritual to the restored order."
+          "explanation": "Even the temple doorframe welcomes Inana home: order is restored."
         },
         {
           "number": "151",
@@ -1765,7 +1765,7 @@
             "simplified": "nugigra dugani maham"
           },
           "translation": "Her speech to the nugig was mighty.",
-          "explanation": "This line's ambiguity, whether referring to Inana or Enheduana, symbolizes the mutual exaltation of the goddess and the priestess."
+          "explanation": "It is unclear whose speech is mighty, Inana’s or Enheduana’s; the poem may mean both, raising goddess and priestess together."
         },
         {
           "number": "152",
@@ -1776,18 +1776,18 @@
             "simplified": "kur gulgul Anda me ba"
           },
           "translation": "Destroyer of mountains, to whom the me were allotted by An,",
-          "explanation": "This phrase parallels earlier descriptions of Inana’s power, reaffirming her role as a cosmic force."
+          "explanation": "Echoes the opening of the poem: “destroyer of mountains” (line 17), with the me granted by An (line 14)."
         },
         {
           "number": "153",
           "sumerian_text": "𒊩𒌆 𒈬 𒄭 𒇷 𒄘 𒌓𒁺 𒀭 𒈹 𒍠 𒊩",
           "transliterations": {
-            "transliteration": "nin-ĝu10 hi-li gu2_e3 dinana za3-mi2",
+            "transliteration": "nin-ĝu10 hi-li gu2_e3 (d)inana za3-mi2",
             "word_by_word": "lady-my delight covered Inana praise",
             "simplified": "ninĝu hili gu e Inana zami"
           },
           "translation": "My lady, wrapped in delight: Inana be praised!",
-          "explanation": "The final line of the poem follows the convention of ending with a phrase praising the deity, bringing the hymn to a ceremonious close."
+          "explanation": "The poem ends, as hymns traditionally did, with a phrase in praise of the deity."
         }
       ]
     }

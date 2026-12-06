@@ -1,29 +1,61 @@
 /* src/assets/styles/variables.css */
 
-/* Импортируем шрифт Roboto с поддержкой кириллицы */
-@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+/* Inter — гротеск с кириллицей для текста, IBM Plex Mono — для транслитерации и номеров */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Noto+Sans+Cuneiform&display=swap");
 
 :root {
-  --font-family: "Roboto", sans-serif;
-  --background-color: #ffffff;
-  --text-color: #333333;
-  --primary-color: #6200ee; /* Основной цвет для заголовков и активных элементов */
-  --secondary-color: grey;
-  --border-color: #dddddd;
-  --sumerian-text-color: #555555;
-  --translation-color: #777777;
-  --explanation-bg-color: #eef;
-  --toggle-button-color: #333333;
-  --highlighted-translit-text-color: #777777; /* Цвет текста в светлом режиме */
+  --font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-cuneiform: "Noto Sans Cuneiform", "Segoe UI Historic", "CuneiformOB", serif;
+
+  /* Бумага и чернила; акцент — цвет обожжённой глины */
+  --paper: #f1f0ec;
+  --ink: #141413;
+  --ink-2: #8b8a85; /* основной цвет строк, как серый текст в рефе */
+  --ink-3: #b9b7b0; /* служебные подписи */
+  --rule: #dcdad3;
+  --clay: #b4532a;
+  --clay-soft: rgba(180, 83, 42, 0.12);
+
+  /* Типографическая шкала */
+  --fs-micro: 10px; /* служебные подписи */
+  --fs-line: 12px; /* строки поэмы капсом */
+  --fs-body: 15px; /* комментарий */
+  --fs-cuneiform: 28px;
+  --tracking-caps: 0.04em;
+
+  /* Сетка: колонка раздела, номера строк, текст */
+  --gutter: 24px;
+  --meta-col: 168px;
+  --num-col: 44px;
+
+  /* Совместимость со старыми переменными */
+  --background-color: var(--paper);
+  --text-color: var(--ink);
+  --primary-color: var(--clay);
+  --secondary-color: var(--ink-2);
+  --border-color: var(--rule);
+  --sumerian-text-color: var(--ink);
+  --transliteration-color: var(--ink);
+  --highlight-bg: var(--clay);
+  --highlighted-translit-text-color: var(--paper);
+  --line-number-color: var(--ink-3);
 }
 
-/* Тёмный режим */
 body.dark {
-  --background-color: #242424;
-  --text-color: rgba(255, 255, 255, 0.87);
-  --border-color: #555555;
-  --sumerian-text-color: #aaaaaa;
-  --translation-color: #cccccc;
-  --explanation-bg-color: #333333;
-  --highlighted-translit-text-color: #000000; /* Цвет текста в тёмном режиме */
+  --paper: #121211;
+  --ink: #ecebe6;
+  --ink-2: #7f7e79;
+  --ink-3: #55544f;
+  --rule: #2a2a28;
+  --clay: #e07a4f;
+  --clay-soft: rgba(224, 122, 79, 0.14);
+}
+
+@media (max-width: 760px) {
+  :root {
+    --gutter: 16px;
+    --fs-line: 11px;
+    --fs-cuneiform: 24px;
+  }
 }
